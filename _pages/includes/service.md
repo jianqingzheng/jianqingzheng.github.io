@@ -27,6 +27,16 @@
 
 <details>
 <summary style="cursor: pointer;">
+<b>Area Chair</b>
+</summary>
+<ul>
+<li> ACM International Conference on Multimedia (ACMMM), 2027 </li>
+<li> International Joint Conferences on Artificial Intelligence (IJCAI) - ECAI, 2026 </li>
+</ul>
+</details>
+
+<details>
+<summary style="cursor: pointer;">
 <b>Organizer </b>
 </summary>
 <ul>
@@ -83,6 +93,8 @@ the 28th-43th <a href="http://www.olsa.life/">Oxford Life Science Association</a
 <ul>
 <li> International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI) 2021, Springer</li>
 <li> Annual Conference on Medical Image Understanding and Analysis (MIUA) 2022, Springer</li>
+<li> International Conference on Learning Representations (ICLR) 2027</li>
+<li> Annual Conference on Neural Information Processing Systems (NeurIPS) 2026</li>
 <li> European Conference on Computer Vision (ECCV) 2022/2024, Springer</li>
 <li> IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2025</li>
 <li> IEEE/CVF International Conference on Computer Vision (ICCV) 2025</li>

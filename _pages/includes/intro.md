@@ -33,11 +33,11 @@ I bring these methods to <b>biomedicine</b>: modelling virtual anatomy in medica
 <script>
   // Touch devices have no hover: tap the panels to show or hide the topic details.
   (function () {
-    var v = document.querySelector('.jz-vision');
-    if (!v) return;
-    v.addEventListener('click', function (e) {
-      if (e.target.closest('a')) return;
-      v.classList.toggle('jz-open');
+    document.querySelectorAll('.jz-vision-col').forEach(function (col) {
+      col.addEventListener('click', function (e) {
+        if (e.target.closest('a')) return;
+        col.classList.toggle('jz-open');
+      });
     });
   })();
 </script>

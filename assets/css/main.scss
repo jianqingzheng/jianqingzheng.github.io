@@ -465,6 +465,26 @@ a.jz-tag:hover { filter: brightness(1.3); }
 }
 .jz-empty { color: #7a8288; font-style: italic; }
 
+// Background (collapsible) with citation statistics on the same row, right-aligned
+.jz-bg-row { position: relative; margin-bottom: 0.5em; }
+.jz-bg-row summary { cursor: pointer; display: inline-block; list-style: none; }
+.jz-bg-row summary::-webkit-details-marker { display: none; }
+.jz-bg-row summary::before { content: "\25B8"; display: inline-block; width: 1em; color: #555; }
+.jz-bg-row details[open] summary::before { content: "\25BE"; }
+.jz-bg-row summary:hover b { color: #22344d; text-decoration: underline; }
+.jz-cite {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 0.9em;
+    line-height: 1.6;
+    img { vertical-align: middle; }
+}
+@media (max-width: 600px) {
+    .jz-cite { position: static; margin-bottom: 0.3em; }
+}
+
+
 // ---- Card figures: collapsible long columns, hover-to-play motion ----
 .jz-fig { position: relative; width: 100%; max-width: 400px; }
 .jz-fig .badge { z-index: 2; }

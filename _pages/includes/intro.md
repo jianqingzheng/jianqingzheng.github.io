@@ -29,13 +29,14 @@ My research asks how structured knowledge beyond observed data (geometric, physi
 </div>
 </div>
 
-- <i>Citation statistics:</i>
+<div class="jz-bg-row">
+<div class="jz-cite"><i>Citation statistics:</i>
 <a href='https://scholar.google.com/citations?user=2bNsYR0AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
-\|
+|
 <a href='https://scholar.google.com/citations?user=2bNsYR0AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url_hindex | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=h-index"></a>
-\|
+|
 <a href='https://scholar.google.com/citations?user=2bNsYR0AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url_i10 | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=i10-index"></a>
-
+</div>
 <details>
 <summary><b>Background</b></summary>
 <p>
@@ -44,3 +45,4 @@ a MRes degree at the <a href='https://www.imperial.ac.uk/hamlyn-centre'>Hamlyn C
 and a BEng degree at University of Liverpool, with my final year project supervised by <a href='https://www.liverpool.ac.uk/electrical-engineering-and-electronics/staff/lin-jiang/'>Dr. Lin Jiang</a> and my second year project supervised by <a href='https://gr.xjtu.edu.cn/web/shusenyang'>Prof. Shusen Yang</a>.
 </p>
 </details>
+</div>

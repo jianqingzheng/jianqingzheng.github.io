@@ -143,8 +143,9 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 </div>
 
 <div class='paper-box' data-tags="reliable medimg">
-<div class='paper-box-image'><div class="jz-fig"><div class="badge">IEEE TSP</div><div class="jz-fig-media">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">IEEE Trans. Signal Proc.</div><div class="jz-fig-media">
 <img src="images/pubs/web/tsp-vae-framework.jpg" loading="lazy" alt="" width="900" height="496" title="Structure of the VAE-like framework for Bayesian inference with a non-linear forward model.">
+<img src="images/pubs/web/tsp-fig7-asl.jpg" loading="lazy" alt="" width="900" height="467" title="Real ASL data: perfusion and ATT maps estimated by analytical VB and the VAE-like structure, using (a) the general and (b) the dispersion kinetic model.">
 </div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="jz-card-tags">{% include tag.html t="reliable" %}{% include tag.html t="medimg" %}</div>

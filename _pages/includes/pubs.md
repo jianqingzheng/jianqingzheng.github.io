@@ -142,6 +142,35 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 </div>
 </div>
 
+<div class='paper-box' data-tags="reliable medimg">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">IEEE TSP</div><div class="jz-fig-media">
+<img src="images/pubs/web/tsp-vae-framework.jpg" loading="lazy" alt="" width="900" height="496" title="Structure of the VAE-like framework for Bayesian inference with a non-linear forward model.">
+</div><div class="jz-fig-hint"></div></div></div>
+<div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="reliable" %}{% include tag.html t="medimg" %}</div>
+
+[Bayesian Inference for Non-Linear Forward Model by Using a VAE-Based Neural Network Structure](https://doi.org/10.1109/TSP.2024.3374115)
+{: .jz-title}
+
+<div class="inline-container">
+<a href="https://doi.org/10.1109/TSP.2024.3374115"><img src="https://img.shields.io/badge/DOI-10.1109%2FTSP.2024.3374115-darkyellow" alt="DOI"></a>
+</div>
+
+Y. Zhang, **J. Q. Zheng**, M. Chappell<abbr title="corresponding author">*</abbr>
+
+- A VAE-like network that performs **Bayesian parameter and uncertainty estimation** for **any non-linear forward model**, amortising inference across voxels and datasets.
+
+<div class="small-box">
+<ul>
+	<li>- Latent variables are tied to the physical parameters of the forward model, which serves as the decoder. </li>
+	<li>- A new loss function and a two-stage sampling strategy enable uncertainty estimation during training. </li>
+	<li>- Evaluated on a toy example and two arterial spin labelling (ASL) perfusion MRI models. </li>
+	<li>- Accuracy comparable to analytical VB and MCMC, with a hundred-fold speed-up (~100 ms per image). </li>
+</ul>
+</div>
+</div>
+</div>
+
 <div class='paper-box' data-tags="structured medimg">
 <div class='paper-box-image'><div class="jz-fig"><div class="badge">CMIG + MICCAIW 2020</div><div class="jz-fig-media">
 <img src="images/pubs/web/dnet-graphic_abstract.jpg" loading="lazy" alt="" width="900" height="359" title="D-net can align two CT volume from arbitrary orientation.">

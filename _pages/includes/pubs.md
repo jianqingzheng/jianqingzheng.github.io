@@ -4,14 +4,20 @@
 
 <h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<div style="float:right;"> [<a href="https://scholar.google.co.uk/citations?user=2bNsYR0AAAAJ"><i class="fas fa-graduation-cap"></i></a>] </div></h1>
 
-## a. Biomedical Data Analysis
+<div class="jz-filter" id="project-filter">
+<span class="jz-filter-label">Show</span><button data-filter="all" class="active">All<span class="jz-count"></span></button><br>
+<span class="jz-filter-label">Methodology</span>{% for t in site.data.tags %}{% if t[1].type == "method" %}<button data-filter="{{ t[0] }}" class="jz-tag-method"><i class="fas {{ t[1].icon }}"></i> {{ t[1].label }}<span class="jz-count"></span></button>{% endif %}{% endfor %}<br>
+<span class="jz-filter-label">Applications</span>{% for t in site.data.tags %}{% if t[1].type == "app" %}<button data-filter="{{ t[0] }}" class="jz-tag-app"><i class="fas {{ t[1].icon }}"></i> {{ t[1].label }}<span class="jz-count"></span></button>{% endif %}{% endfor %}
+</div>
 
-<div class='paper-box'>
+<div class='paper-box' data-tags="spatial medimg">
 <div class='paper-box-image'><div><div class="badge">Med Image Anal (IF:13.8)</div>
 <img src='images/pubs/DRDM-graphic_abstract.png' alt="sym" width="100%" title="The graphic abstract of Deformation-Recovery Diffusion Model.">
 <img src='images/pubs/drdm_demo.gif' loading="lazy" alt="sym" width="100%" title="An examplar DRDM result">
 </div></div>
 <div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="medimg" %}</div>
+
 [Deformation-Recovery Diffusion Model (DRDM): Instance Deformation for Image Manipulation and Synthesis](https://jianqingzheng.github.io/def_diff_rec/)
 
 <div class="inline-container">
@@ -39,12 +45,14 @@
 </div>
 
 
-<div class='paper-box'>
+<div class='paper-box' data-tags="spatial medimg">
 <div class='paper-box-image'><div><div class="badge">Med Image Anal (IF:13.8)</div>
 <img src='images/pubs/RAN-graphic_abstract.jpg' alt="sym" width="100%" title="The graphic abstract of Residual Aligner Network.">
 <img src='images/pubs/deformable_reg.gif' loading="lazy" alt="sym" width="100%" title="An examplar deformable registration result">
 </div></div>
 <div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="medimg" %}</div>
+
 [Residual Aligner-based Network (RAN): Motion-Separable Structure for Coarse-to-fine Discontinuous Deformable Registration](https://jianqingzheng.github.io/res_aligner_net/)
 
 <div class="inline-container">
@@ -78,11 +86,13 @@
 </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box' data-tags="spatial medimg">
 <div class='paper-box-image'><div><div class="badge">CMIG (IF:7.4) + MICCAIW 2020</div>
 <img src='images/pubs/dnet-graphic_abstract.jpg' alt="sym" width="100%" title="D-net can align two CT volume from arbitrary orientation.">
 <img src='images/pubs/cartilage_area.jpg' alt="sym" width="100%" title="The subtraction between aligned CT scans with and without contrast enhancement highlights the cartilage area."></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="medimg" %}</div>
+
 [Accurate volume alignment of arbitrarily oriented tibiae based on a mutual attention network for osteoarthritis analysis](https://www.sciencedirect.com/science/article/pii/S0895611123000228)
 \| 
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.compmedimag.2023.102204-darkyellow)](https://doi.org/10.1016/j.compmedimag.2023.102204)
@@ -109,11 +119,13 @@
 </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box' data-tags="spatial medimg">
 <div class='paper-box-image'><div><div class="badge">ICRA 2020</div>
 <img src='images/pubs/125.gif' loading="lazy" alt="sym" width="49%" title="The dilation setting (1,2,5...) in DeepLab results in a smaller receptive field even though with more layers.">
 <img src='images/pubs/139.gif' loading="lazy" id="acnn_rf" alt="sym" width="49%" title="Our dilation setting (1,3,9...) in ACNN results in a larger receptive field with fewer layers."></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="medimg" %}</div>
+
 [ACNN: a Full Resolution DCNN for Medical Image Segmentation](https://doi.org/10.1109/ICRA40945.2020.9197328)
 
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FICRA40945.2020.9197328-darkyellow)](https://doi.org/10.1109/ICRA40945.2020.9197328)
@@ -134,13 +146,14 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 </div>
 </div>
 
-## b. Surgical Navigation
 
-<div class='paper-box'>
+<div class='paper-box' data-tags="physical surgery">
 <div class='paper-box-image'><div><div class="badge">ICRA 2019</div>
 <img src='images/pubs/demo-recover.gif' loading="lazy" alt="sym" width="50%" title="The 3D abdominal aortic center line recovered from one 2D X-ray image.">
 <img src='images/pubs/demo-visual.gif' loading="lazy" alt="sym" width="48%" title="How it looks like when a catheter moves along the recovered center line of aorta."></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="physical" %}{% include tag.html t="surgery" %}</div>
+
 [Towards 3D Path Planning from a Single 2D Fluoroscopic Image for Fenestrated Endovascular Aortic Repair](https://ieeexplore.ieee.org/abstract/document/8793918)
 
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FICRA.2019.8793918-darkyellow)](https://ieeexplore.ieee.org/abstract/document/8793918/)
@@ -160,10 +173,12 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box' data-tags="spatial surgery">
 <div class='paper-box-image'><div><div class="badge">MICCAI 2022</div>
 <img src='images/pubs/m3depth_framework.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="surgery" %}</div>
+
 [Self-Supervised Depth Estimation in Laparoscopic Image using 3D Geometric Consistency](https://doi.org/10.1007/978-3-031-16449-1_2)
 
 [![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--3--031--16449--1__2-darkyellow)](https://doi.org/10.1007/978-3-031-16449-1_2)
@@ -185,12 +200,13 @@ B. Huang, **J. Q. Zheng**, A. Nguyen, C. Xu, I. Gkouzionis, K. Vyas, D. Tuch, S.
 </div>
 </div>
 
-## c. Computational Biology and Bioinformatics
 
-<div class='paper-box'>
+<div class='paper-box' data-tags="sciai immuno">
 <div class='paper-box-image'><div><div class="badge">Cell Research (IF:46.3)</div>
 <img src='images/pubs/xbcrnet.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="sciai" %}{% include tag.html t="immuno" %}</div>
+
 [Deep learning-based rapid generation of broadly reactive antibodies against SARS-CoV-2 and its Omicron variant](https://www.nature.com/articles/s41422-022-00727-6)
 
 <div class="inline-container">
@@ -252,3 +268,29 @@ H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="e
 </div>
 </div>
 
+<p class="jz-empty" id="project-empty" style="display:none">No selected projects under this tag yet.</p>
+
+<script>
+(function () {
+  var cards = document.querySelectorAll('.paper-box[data-tags]');
+  var buttons = document.querySelectorAll('#project-filter button[data-filter]');
+  function has(card, f) { return f === 'all' || (' ' + card.getAttribute('data-tags') + ' ').indexOf(' ' + f + ' ') >= 0; }
+  buttons.forEach(function (b) {
+    var f = b.getAttribute('data-filter'), n = 0;
+    cards.forEach(function (c) { if (has(c, f)) n++; });
+    b.querySelector('.jz-count').textContent = ' ' + n;
+  });
+  function apply(f) {
+    var shown = 0;
+    cards.forEach(function (c) { var ok = has(c, f); c.style.display = ok ? '' : 'none'; if (ok) shown++; });
+    buttons.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-filter') === f); });
+    document.getElementById('project-empty').style.display = shown ? 'none' : '';
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-filter]');
+    if (el) apply(el.getAttribute('data-filter'));
+  });
+  var m = /[?&]tag=([a-z]+)/.exec(window.location.search);
+  if (m) apply(m[1]);
+})();
+</script>

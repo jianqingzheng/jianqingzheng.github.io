@@ -1,0 +1,38 @@
+# Research tags used in Research Vision, News and Selected Research Projects.
+# type: method (AI / statistics audience) | app (biomedical / robotics audience)
+# Render with: {% include tag.html t="spatial" %}   (add link=true to make it a project filter)
+spatial:
+  type: method
+  label: "Spatial & Generative AI"
+  icon: fa-cubes
+  desc: "Geometry- and physics-structured architectures, registration and deformation-centric generative models (D-Net, H-Net, RAN, DRDM)"
+reliable:
+  type: method
+  label: "Reliable ML"
+  icon: fa-shield-alt
+  desc: "Quantifying, predicting and recalibrating model performance under distribution shift (CaliPPer)"
+sciai:
+  type: method
+  label: "Scientific AI"
+  icon: fa-flask
+  desc: "Knowledge-grounded reasoning and multi-agent systems for scientific discovery (MetaBCR, ImmuneAgent)"
+physical:
+  type: method
+  label: "Physical AI"
+  icon: fa-atom
+  desc: "AI shaped by the structure of physical sensing, robotic and computing systems (OCiC)"
+medimg:
+  type: app
+  label: "Medical Imaging"
+  icon: fa-laptop-medical
+  desc: "Virtual anatomy: segmentation, registration and synthesis of 3D medical images"
+surgery:
+  type: app
+  label: "Surgical Robotics"
+  icon: fa-heartbeat
+  desc: "3D reconstruction, depth estimation and navigation for robot-assisted surgery and telesurgery"
+immuno:
+  type: app
+  label: "Immunology & Biology"
+  icon: fa-dna
+  desc: "Antibody and vaccine design, B/T-cell repertoire analysis"

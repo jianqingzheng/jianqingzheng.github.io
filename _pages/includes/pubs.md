@@ -12,6 +12,7 @@
 <div class="jz-card-tags">{% include tag.html t="surgery" %}{% include tag.html t="sciai" %}</div>
 
 [Optical Computation-in-Communication enables low-latency, high-fidelity perception in telesurgery](https://arxiv.org/abs/2510.14058)
+{: .jz-title}
 
 <div class="inline-container">
 <a href="https://arxiv.org/abs/2510.14058"><img src="https://img.shields.io/badge/arXiv-2510.14058-b31b1b.svg" alt="arXiv"></a>
@@ -41,6 +42,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 <div class="jz-card-tags">{% include tag.html t="reliable" %}{% include tag.html t="immuno" %}</div>
 
 [CaliPPer: Quantifying, predicting and improving AI model performance for binding prediction](https://doi.org/10.48550/arXiv.2606.07258)
+{: .jz-title}
 
 <div class="inline-container">
 <a href="https://doi.org/10.48550/arXiv.2606.07258"><img src="https://img.shields.io/badge/arXiv-2606.07258-b31b1b.svg" alt="arXiv"></a>
@@ -71,6 +73,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
 [Deformation-Recovery Diffusion Model (DRDM): Instance Deformation for Image Manipulation and Synthesis](https://jianqingzheng.github.io/def_diff_rec/)
+{: .jz-title}
 
 <div class="inline-container">
 <a href="https://jianqingzheng.github.io/def_diff_rec/"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fjianqingzheng.github.io%2Fdef_diff_rec%2F&up_message=online&up_color=darkcyan&down_message=offline&down_color=darkgray&label=Project%20Page"></a>
@@ -106,6 +109,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
 [Residual Aligner-based Network (RAN): Motion-Separable Structure for Coarse-to-fine Discontinuous Deformable Registration](https://jianqingzheng.github.io/res_aligner_net/)
+{: .jz-title}
 
 <div class="inline-container">
 <a href="https://jianqingzheng.github.io/res_aligner_net/"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fjianqingzheng.github.io%2Fres_aligner_net%2F&up_message=online&up_color=darkcyan&down_message=offline&down_color=darkgray&label=Project%20Page"></a>
@@ -147,11 +151,13 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
 [Accurate volume alignment of arbitrarily oriented tibiae based on a mutual attention network for osteoarthritis analysis](https://www.sciencedirect.com/science/article/pii/S0895611123000228)
+{: .jz-title}
 \| 
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.compmedimag.2023.102204-darkyellow)](https://doi.org/10.1016/j.compmedimag.2023.102204)
 [![Patent](https://img.shields.io/badge/Patent-pending-orange)]()
 
 [D-net: siamese based network for arbitrarily oriented volume alignment](https://link.springer.com/chapter/10.1007/978-3-030-61056-2_6)
+{: .jz-title}
 \| 
 [![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--3--030--61056--2__6-darkyellow)](https://doi.org/10.1007/978-3-030-61056-2_6)
 [![arXiv](https://img.shields.io/badge/arXiv-2101.10248-b31b1b.svg)](https://arxiv.org/abs/2101.10248)
@@ -181,6 +187,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
 [ACNN: a Full Resolution DCNN for Medical Image Segmentation](https://doi.org/10.1109/ICRA40945.2020.9197328)
+{: .jz-title}
 
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FICRA40945.2020.9197328-darkyellow)](https://doi.org/10.1109/ICRA40945.2020.9197328)
 [![arXiv](https://img.shields.io/badge/arXiv-1901.09203-b31b1b.svg)](https://arxiv.org/abs/1901.09203)
@@ -210,6 +217,7 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="surgery" %}</div>
 
 [Towards 3D Path Planning from a Single 2D Fluoroscopic Image for Fenestrated Endovascular Aortic Repair](https://ieeexplore.ieee.org/abstract/document/8793918)
+{: .jz-title}
 
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FICRA.2019.8793918-darkyellow)](https://ieeexplore.ieee.org/abstract/document/8793918/)
 [![arXiv](https://img.shields.io/badge/arXiv-1809.05955-b31b1b.svg)](https://arxiv.org/abs/1809.05955)
@@ -236,6 +244,7 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="surgery" %}</div>
 
 [Self-Supervised Depth Estimation in Laparoscopic Image using 3D Geometric Consistency](https://doi.org/10.1007/978-3-031-16449-1_2)
+{: .jz-title}
 
 [![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--3--031--16449--1__2-darkyellow)](https://doi.org/10.1007/978-3-031-16449-1_2)
 [![arXiv](https://img.shields.io/badge/arXiv-2208.08407-b31b1b.svg)](https://arxiv.org/abs/2208.08407)
@@ -265,6 +274,7 @@ B. Huang, **J. Q. Zheng**, A. Nguyen, C. Xu, I. Gkouzionis, K. Vyas, D. Tuch, S.
 <div class="jz-card-tags">{% include tag.html t="sciai" %}{% include tag.html t="immuno" %}</div>
 
 [Deep learning-based rapid generation of broadly reactive antibodies against SARS-CoV-2 and its Omicron variant](https://www.nature.com/articles/s41422-022-00727-6)
+{: .jz-title}
 
 <div class="inline-container">
 <a href="https://jianqingzheng.github.io/XBCR-net/">

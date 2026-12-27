@@ -4,6 +4,64 @@
 
 <h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<span class="jz-proj-filter" id="project-filter"><select id="project-select" aria-label="Filter projects by tag"><option value="all" selected>All</option><optgroup label="Methodology">{% for t in site.data.tags %}{% if t[1].type == "method" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup><optgroup label="Applications">{% for t in site.data.tags %}{% if t[1].type == "app" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup></select></span></h1>
 
+<div class='paper-box' data-tags="surgery sciai">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Nat Commun (IF:18.1)</div><div class="jz-fig-media">
+<img src="images/pubs/web/ocic-fig1.jpg" loading="lazy" alt="" width="900" height="850" title="Optical Computation-in-Communication (OCiC) for low-latency telesurgery perception.">
+</div><div class="jz-fig-hint"></div></div></div>
+<div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="surgery" %}{% include tag.html t="sciai" %}</div>
+
+[Optical Computation-in-Communication enables low-latency, high-fidelity perception in telesurgery](https://arxiv.org/abs/2510.14058)
+
+<div class="inline-container">
+<a href="https://arxiv.org/abs/2510.14058"><img src="https://img.shields.io/badge/arXiv-2510.14058-b31b1b.svg" alt="arXiv"></a>
+<a href="https://arxiv.org/abs/2510.14058"><img src="https://img.shields.io/badge/Nature%20Communications-accepted-darkcyan" alt="Nature Communications"></a>
+</div>
+
+R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<abbr title="co-corresponding author">*</abbr>, Y. Z. Lu, J. W. Cui, Q. Ren, Y. J. Yu, J. E. Wu, Z. Y. Wang, X. L. Lin, D. Zhang, M. Tang, C. Masouros, H. Liu, C. P. Liu<abbr title="co-corresponding author">*</abbr>
+
+- AI inference is performed **within the optical communication link**, so computation and transmission no longer add up in latency, enabling **real-time AI perception for telesurgery**.
+
+<div class="small-box">
+<ul>
+	<li>- Optical Remote Computing Units (ORCUs) are integrated directly into the fibre pathway, each reaching up to 69 tera-operations per second per channel via two-dimensional photonic convolution.</li>
+	<li>- Inference fidelity stays within 0.1% of CPU/GPU baselines on image classification and coronary angiography segmentation.</li>
+	<li>- The design intrinsically mitigates cumulative error propagation, a longstanding barrier to deep optical networks.</li>
+	<li>- Robustness is validated in outdoor dark-fibre deployments; scaled up, OCiC supports low-latency telesurgery over distances up to 10,000 km.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class='paper-box' data-tags="reliable immuno">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Preprint 2026 (under review)</div><div class="jz-fig-media">
+<img src="images/pubs/web/calipper-fig1.jpg" loading="lazy" alt="" width="900" height="815" title="The CaliPPer framework: Sample-to-Domain Distance, performance degradation curve and Bayesian recalibration.">
+</div><div class="jz-fig-hint"></div></div></div>
+<div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="reliable" %}{% include tag.html t="immuno" %}</div>
+
+[CaliPPer: Quantifying, predicting and improving AI model performance for binding prediction](https://doi.org/10.48550/arXiv.2606.07258)
+
+<div class="inline-container">
+<a href="https://doi.org/10.48550/arXiv.2606.07258"><img src="https://img.shields.io/badge/arXiv-2606.07258-b31b1b.svg" alt="arXiv"></a>
+<a href="https://github.com/jianqingzheng/CaliPPer"><img src="https://img.shields.io/github/stars/jianqingzheng/CaliPPer?style=social&label=Code+★" alt="code"></a>
+</div>
+
+**J. Q. Zheng**<abbr title="equal contribution">†</abbr><abbr title="co-corresponding author">*</abbr>, H. Lou<abbr title="equal contribution">†</abbr>, Z. Yin<abbr title="equal contribution">†</abbr>, S. Farrar, Y. Zhou, E. Antoun, X. Cao<abbr title="co-corresponding author">*</abbr>, T. Dong<abbr title="co-corresponding author">*</abbr>
+
+- A post-hoc framework that predicts **how well a binding-prediction model will perform on a new dataset**, and recalibrates its predictions **without new labels**.
+
+<div class="small-box">
+<ul>
+	<li>- A multi-chain Sample-to-Domain Distance (S2DD) is paired with distance-aware Bayesian recalibration.</li>
+	<li>- It operates at three resolutions: generalisability score, aggregate performance prediction and per-sample confidence.</li>
+	<li>- Across ten models, eight architectures and two immune-receptor domains, distance&ndash;performance correlations reach |r| = 0.80&ndash;0.92, AUROC/AP/F1 are predicted with mean absolute errors of 0.008&ndash;0.070, and AUROC improves by up to +0.20 on unseen epitopes/variants.</li>
+	<li>- Applied retrospectively to five published TCR, BCR, MHC&ndash;peptide and small-molecule studies, CaliPPer raises true discovery rates in all five (e.g. 0/5 &rarr; 3/5 confirmed neoantigens).</li>
+</ul>
+</div>
+</div>
+</div>
+
 <div class='paper-box' data-tags="structured medimg">
 <div class='paper-box-image'><div class="jz-fig"><div class="badge">Med Image Anal (IF:13.8)</div><div class="jz-fig-media">
 <img src="images/pubs/web/DRDM-graphic_abstract.jpg" loading="lazy" alt="" width="900" height="346" title="The graphic abstract of Deformation-Recovery Diffusion Model.">

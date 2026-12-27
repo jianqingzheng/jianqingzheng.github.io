@@ -9,6 +9,7 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="assets/css/academicons.css"/>
 
+{% if page.mathjax %}
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
@@ -19,6 +20,7 @@
   });
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+{% endif %}
 
 
 <script type="text/javascript">
@@ -26,6 +28,7 @@
 
     document.addEventListener('click', function(event) {
         var fold_content = document.getElementById('fold_content');
+        if (!fold_content) return;
         var isClickInside = fold_content.contains(event.target) || event.target.closest('#title');
 
         if (!isClickInside) {
@@ -49,7 +52,8 @@
         event.stopPropagation();
     }
 
-    document.getElementById('title').addEventListener('click', onTileClick);
+    var titleEl = document.getElementById('title');
+    if (titleEl) titleEl.addEventListener('click', onTileClick);
 </script>
 
 <!-- end custom head snippets -->

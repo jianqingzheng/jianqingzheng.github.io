@@ -21,11 +21,11 @@ ___
 
 ___
 ---
-{% include_relative includes/talks.md %}
+{% include_relative includes/service.md %}
 
 ___
 ---
-{% include_relative includes/service.md %}
+{% include_relative includes/talks.md %}
 
 ___
 ---

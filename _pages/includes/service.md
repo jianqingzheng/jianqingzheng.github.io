@@ -2,7 +2,7 @@
 
 <div class="jz-service">
 
-<details>
+<details open>
 <summary>
 <b>Advisory Committee</b>
 </summary>
@@ -13,7 +13,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary>
 <b>Editorial Board </b>
 </summary>
@@ -27,7 +27,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary>
 <b>Area Chair</b>
 </summary>
@@ -37,7 +37,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary>
 <b>Organizer </b>
 </summary>

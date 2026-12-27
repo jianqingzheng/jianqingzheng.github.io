@@ -643,3 +643,40 @@ body { line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoo
     }
     .small-box ul { color: #555c63; line-height: 1.5; }
 }
+
+// ---------------------------------------------------------------
+// Talks: year column (as in News) + type label
+// ---------------------------------------------------------------
+ul.jz-talks {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+    li {
+        position: relative;
+        padding-left: 3.4em;
+        margin-bottom: 0.55em;
+        line-height: 1.55;
+        &::before {
+            content: attr(data-year);
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #809898;
+            font-variant-numeric: tabular-nums;
+        }
+    }
+}
+.jz-talk-type {
+    display: inline-block;
+    font-size: 0.78em;
+    line-height: 1.5;
+    padding: 0 0.55em;
+    margin-left: 0.25em;
+    border-radius: 3px;
+    border: 1px solid #b8c0c6;
+    color: #5b646b;
+    white-space: nowrap;
+    vertical-align: 1px;
+    &.invited { background: $jz-method; border-color: $jz-method; color: #fff; }
+    &.oral { border-color: $jz-method; color: $jz-method; }
+}

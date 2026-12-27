@@ -35,7 +35,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 </div>
 
 <div class='paper-box' data-tags="reliable immuno">
-<div class='paper-box-image'><div class="jz-fig"><div class="badge">Preprint 2026 · Under review</div><div class="jz-fig-media">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Preprint 2026</div><div class="jz-fig-media">
 <img src="images/pubs/web/calipper-fig1.jpg" loading="lazy" alt="" width="900" height="815" title="The CaliPPer framework: Sample-to-Domain Distance, performance degradation curve and Bayesian recalibration.">
 </div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">

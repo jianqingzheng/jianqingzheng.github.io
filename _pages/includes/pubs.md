@@ -2,7 +2,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 
-<h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<span class="jz-proj-filter" id="project-filter"><button type="button" data-filter="all" class="active">All<span class="jz-count"></span></button><span class="jz-sep">|</span><select id="project-select" aria-label="Filter projects by tag"><option value="" disabled selected>Filtered</option><optgroup label="Methodology">{% for t in site.data.tags %}{% if t[1].type == "method" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup><optgroup label="Applications">{% for t in site.data.tags %}{% if t[1].type == "app" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup></select></span></h1>
+<h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<span class="jz-proj-filter" id="project-filter"><select id="project-select" aria-label="Filter projects by tag"><option value="all" selected>All</option><optgroup label="Methodology">{% for t in site.data.tags %}{% if t[1].type == "method" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup><optgroup label="Applications">{% for t in site.data.tags %}{% if t[1].type == "app" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup></select></span></h1>
 
 <div class='paper-box' data-tags="structured medimg">
 <div class='paper-box-image'><div><div class="badge">Med Image Anal (IF:13.8)</div>
@@ -267,12 +267,11 @@ H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="e
 <script>
 (function () {
   var cards = document.querySelectorAll('.paper-box[data-tags]');
-  var allBtn = document.querySelector('#project-filter button[data-filter="all"]');
   var sel = document.getElementById('project-select');
   function has(card, f) { return f === 'all' || (' ' + card.getAttribute('data-tags') + ' ').indexOf(' ' + f + ' ') >= 0; }
   function count(f) { var n = 0; cards.forEach(function (c) { if (has(c, f)) n++; }); return n; }
-  allBtn.querySelector('.jz-count').textContent = ' ' + count('all');
-  Array.prototype.forEach.call(sel.querySelectorAll('option:not([value=""])'), function (o) {
+  // counts are computed from the cards on the page, so they update automatically
+  Array.prototype.forEach.call(sel.querySelectorAll('option'), function (o) {
     o.textContent = o.textContent + ' (' + count(o.value) + ')';
   });
   // Card tags: top-right of the card when the image column is taller than the text,
@@ -292,9 +291,8 @@ H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="e
   function apply(f) {
     var shown = 0;
     cards.forEach(function (c) { var ok = has(c, f); c.style.display = ok ? '' : 'none'; if (ok) shown++; });
-    allBtn.classList.toggle('active', f === 'all');
     sel.classList.toggle('active', f !== 'all');
-    sel.value = f === 'all' ? '' : f;
+    sel.value = f;
     document.getElementById('project-empty').style.display = shown ? 'none' : '';
     placeTags();
   }

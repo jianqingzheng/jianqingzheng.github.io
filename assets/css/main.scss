@@ -453,19 +453,18 @@ a.jz-tag:hover { filter: brightness(1.3); }
     .jz-sep { color: #b8bec2; margin: 0 6px; }
 }
 
-// Card tags: right of the first text line, or card top-right if the image is taller
+// Card tags: own row above the title, right-aligned.
+// If the image is taller than the text, pinned to the card's top-right (level with the image top).
 .paper-box { position: relative; }
-.jz-card-tags { float: right; margin: 0 0 0.3em 0.6em; }
+.jz-card-tags { text-align: right; margin: 0 0 0.3em 0; }
 .paper-box.jz-tags-top .jz-card-tags {
     position: absolute;
     top: 0.7em;
     right: 0.7em;
-    float: none;
     margin: 0;
 }
 .jz-empty { color: #7a8288; font-style: italic; }
 
 @media (max-width: 600px) {
     .jz-proj-filter { float: none; display: block; margin-top: 0.3em; }
-    .jz-card-tags { float: none; margin: 0 0 0.3em 0; }
 }

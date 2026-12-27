@@ -366,8 +366,8 @@ details {
 // ---------------------------------------------------------------
 // Research tags (methods vs applications), vision panel, filters
 // ---------------------------------------------------------------
-$jz-method: #1f4e79;
-$jz-app: #5c6666;
+$jz-method: #22344d;   // deep navy  (Structured & Reliable AI)
+$jz-app:    #5a3a41;   // deep wine  (Biomedical Questions & Clinical Tasks)
 
 .jz-tag {
     display: inline-block;
@@ -385,7 +385,22 @@ $jz-app: #5c6666;
 }
 .jz-tag-method { background-color: $jz-method; }
 .jz-tag-app    { background-color: $jz-app; }
-a.jz-tag:hover { filter: brightness(1.25); }
+a.jz-tag:hover { filter: brightness(1.3); }
+
+// News: icon only, full label slides out on hover / focus
+.jz-tag.jz-compact {
+    padding: 0 5px;
+    cursor: default;
+    i { margin-right: 0; }
+    .jz-label {
+        display: inline-block;
+        max-width: 0;
+        overflow: hidden;
+        vertical-align: bottom;
+        transition: max-width 0.25s ease, margin-left 0.25s ease;
+    }
+    &:hover .jz-label, &:focus .jz-label { max-width: 14em; margin-left: 4px; }
+}
 
 .jz-lead { text-align: left; margin-bottom: 0.8em; }
 
@@ -412,38 +427,45 @@ a.jz-tag:hover { filter: brightness(1.25); }
 }
 .jz-desc { color: #555; display: block; margin-top: 1px; }
 
-.jz-filter {
-    margin: 0.3em 0 1.2em 0;
-    line-height: 2;
-    .jz-filter-label {
-        display: inline-block;
-        min-width: 7.5em;
-        font-size: 0.85em;
-        color: #7a8288;
-        font-weight: bold;
-    }
-    button {
-        font-family: Arial, sans-serif;
-        font-size: 12px;
-        padding: 1px 8px;
-        margin: 2px 3px 2px 0;
-        border-radius: 3px;
-        cursor: pointer;
+// Projects: "All | Filtered [select]" on the section title row
+.jz-proj-filter {
+    float: right;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 2.2;
+    button, select {
+        font-family: inherit;
+        font-size: 13px;
+        color: #444;
         background: #fff;
         border: 1px solid #b8bec2;
-        color: #444;
-        i { font-size: 10px; margin-right: 2px; }
-        .jz-count { color: #999; margin-left: 3px; }
-        &.jz-tag-method { border-color: $jz-method; color: $jz-method; }
-        &.jz-tag-app    { border-color: $jz-app; color: $jz-app; }
-        &.active { color: #fff; background: #444; border-color: #444; .jz-count { color: #ddd; } }
-        &.jz-tag-method.active { background: $jz-method; }
-        &.jz-tag-app.active    { background: $jz-app; }
+        border-radius: 3px;
+        padding: 1px 8px;
+        cursor: pointer;
+        vertical-align: middle;
     }
+    button.active { color: #fff; background: $jz-method; border-color: $jz-method; }
+    button .jz-count { opacity: 0.7; margin-left: 2px; }
+    select { max-width: 13em; }
+    select.active { color: #fff; background: $jz-app; border-color: $jz-app; }
+    select option, select optgroup { color: #333; background: #fff; }
+    .jz-sep { color: #b8bec2; margin: 0 6px; }
 }
-.jz-card-tags { margin-bottom: 0.3em; }
+
+// Card tags: right of the first text line, or card top-right if the image is taller
+.paper-box { position: relative; }
+.jz-card-tags { float: right; margin: 0 0 0.3em 0.6em; }
+.paper-box.jz-tags-top .jz-card-tags {
+    position: absolute;
+    top: 0.7em;
+    right: 0.7em;
+    float: none;
+    margin: 0;
+}
 .jz-empty { color: #7a8288; font-style: italic; }
+
 @media (max-width: 600px) {
-    .jz-filter .jz-filter-label { display: block; min-width: 0; line-height: 1.6; }
-    .jz-filter br { display: none; }
+    .jz-proj-filter { float: none; display: block; margin-top: 0.3em; }
+    .jz-card-tags { float: none; margin: 0 0 0.3em 0; }
 }

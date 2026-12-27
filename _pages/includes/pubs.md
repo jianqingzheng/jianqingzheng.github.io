@@ -2,21 +2,15 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 
-<h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<div style="float:right;"> [<a href="https://scholar.google.co.uk/citations?user=2bNsYR0AAAAJ"><i class="fas fa-graduation-cap"></i></a>] </div></h1>
+<h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<span class="jz-proj-filter" id="project-filter"><button type="button" data-filter="all" class="active">All<span class="jz-count"></span></button><span class="jz-sep">|</span><select id="project-select" aria-label="Filter projects by tag"><option value="" disabled selected>Filtered</option><optgroup label="Methodology">{% for t in site.data.tags %}{% if t[1].type == "method" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup><optgroup label="Applications">{% for t in site.data.tags %}{% if t[1].type == "app" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup></select></span></h1>
 
-<div class="jz-filter" id="project-filter">
-<span class="jz-filter-label">Show</span><button data-filter="all" class="active">All<span class="jz-count"></span></button><br>
-<span class="jz-filter-label">Methodology</span>{% for t in site.data.tags %}{% if t[1].type == "method" %}<button data-filter="{{ t[0] }}" class="jz-tag-method"><i class="fas {{ t[1].icon }}"></i> {{ t[1].label }}<span class="jz-count"></span></button>{% endif %}{% endfor %}<br>
-<span class="jz-filter-label">Applications</span>{% for t in site.data.tags %}{% if t[1].type == "app" %}<button data-filter="{{ t[0] }}" class="jz-tag-app"><i class="fas {{ t[1].icon }}"></i> {{ t[1].label }}<span class="jz-count"></span></button>{% endif %}{% endfor %}
-</div>
-
-<div class='paper-box' data-tags="spatial medimg">
+<div class='paper-box' data-tags="structured medimg">
 <div class='paper-box-image'><div><div class="badge">Med Image Anal (IF:13.8)</div>
 <img src='images/pubs/DRDM-graphic_abstract.png' alt="sym" width="100%" title="The graphic abstract of Deformation-Recovery Diffusion Model.">
 <img src='images/pubs/drdm_demo.gif' loading="lazy" alt="sym" width="100%" title="An examplar DRDM result">
 </div></div>
 <div class='paper-box-text' markdown="1">
-<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="medimg" %}</div>
+<div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
 [Deformation-Recovery Diffusion Model (DRDM): Instance Deformation for Image Manipulation and Synthesis](https://jianqingzheng.github.io/def_diff_rec/)
 
@@ -45,13 +39,13 @@
 </div>
 
 
-<div class='paper-box' data-tags="spatial medimg">
+<div class='paper-box' data-tags="structured medimg">
 <div class='paper-box-image'><div><div class="badge">Med Image Anal (IF:13.8)</div>
 <img src='images/pubs/RAN-graphic_abstract.jpg' alt="sym" width="100%" title="The graphic abstract of Residual Aligner Network.">
 <img src='images/pubs/deformable_reg.gif' loading="lazy" alt="sym" width="100%" title="An examplar deformable registration result">
 </div></div>
 <div class='paper-box-text' markdown="1">
-<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="medimg" %}</div>
+<div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
 [Residual Aligner-based Network (RAN): Motion-Separable Structure for Coarse-to-fine Discontinuous Deformable Registration](https://jianqingzheng.github.io/res_aligner_net/)
 
@@ -86,12 +80,12 @@
 </div>
 </div>
 
-<div class='paper-box' data-tags="spatial medimg">
+<div class='paper-box' data-tags="structured medimg">
 <div class='paper-box-image'><div><div class="badge">CMIG (IF:7.4) + MICCAIW 2020</div>
 <img src='images/pubs/dnet-graphic_abstract.jpg' alt="sym" width="100%" title="D-net can align two CT volume from arbitrary orientation.">
 <img src='images/pubs/cartilage_area.jpg' alt="sym" width="100%" title="The subtraction between aligned CT scans with and without contrast enhancement highlights the cartilage area."></div></div>
 <div class='paper-box-text' markdown="1">
-<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="medimg" %}</div>
+<div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
 [Accurate volume alignment of arbitrarily oriented tibiae based on a mutual attention network for osteoarthritis analysis](https://www.sciencedirect.com/science/article/pii/S0895611123000228)
 \| 
@@ -119,12 +113,12 @@
 </div>
 </div>
 
-<div class='paper-box' data-tags="spatial medimg">
+<div class='paper-box' data-tags="structured medimg">
 <div class='paper-box-image'><div><div class="badge">ICRA 2020</div>
 <img src='images/pubs/125.gif' loading="lazy" alt="sym" width="49%" title="The dilation setting (1,2,5...) in DeepLab results in a smaller receptive field even though with more layers.">
 <img src='images/pubs/139.gif' loading="lazy" id="acnn_rf" alt="sym" width="49%" title="Our dilation setting (1,3,9...) in ACNN results in a larger receptive field with fewer layers."></div></div>
 <div class='paper-box-text' markdown="1">
-<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="medimg" %}</div>
+<div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
 [ACNN: a Full Resolution DCNN for Medical Image Segmentation](https://doi.org/10.1109/ICRA40945.2020.9197328)
 
@@ -147,12 +141,12 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 </div>
 
 
-<div class='paper-box' data-tags="physical surgery">
+<div class='paper-box' data-tags="structured surgery">
 <div class='paper-box-image'><div><div class="badge">ICRA 2019</div>
 <img src='images/pubs/demo-recover.gif' loading="lazy" alt="sym" width="50%" title="The 3D abdominal aortic center line recovered from one 2D X-ray image.">
 <img src='images/pubs/demo-visual.gif' loading="lazy" alt="sym" width="48%" title="How it looks like when a catheter moves along the recovered center line of aorta."></div></div>
 <div class='paper-box-text' markdown="1">
-<div class="jz-card-tags">{% include tag.html t="physical" %}{% include tag.html t="surgery" %}</div>
+<div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="surgery" %}</div>
 
 [Towards 3D Path Planning from a Single 2D Fluoroscopic Image for Fenestrated Endovascular Aortic Repair](https://ieeexplore.ieee.org/abstract/document/8793918)
 
@@ -173,11 +167,11 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 </div>
 </div>
 
-<div class='paper-box' data-tags="spatial surgery">
+<div class='paper-box' data-tags="structured surgery">
 <div class='paper-box-image'><div><div class="badge">MICCAI 2022</div>
 <img src='images/pubs/m3depth_framework.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-<div class="jz-card-tags">{% include tag.html t="spatial" %}{% include tag.html t="surgery" %}</div>
+<div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="surgery" %}</div>
 
 [Self-Supervised Depth Estimation in Laparoscopic Image using 3D Geometric Consistency](https://doi.org/10.1007/978-3-031-16449-1_2)
 
@@ -273,23 +267,45 @@ H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="e
 <script>
 (function () {
   var cards = document.querySelectorAll('.paper-box[data-tags]');
-  var buttons = document.querySelectorAll('#project-filter button[data-filter]');
+  var allBtn = document.querySelector('#project-filter button[data-filter="all"]');
+  var sel = document.getElementById('project-select');
   function has(card, f) { return f === 'all' || (' ' + card.getAttribute('data-tags') + ' ').indexOf(' ' + f + ' ') >= 0; }
-  buttons.forEach(function (b) {
-    var f = b.getAttribute('data-filter'), n = 0;
-    cards.forEach(function (c) { if (has(c, f)) n++; });
-    b.querySelector('.jz-count').textContent = ' ' + n;
+  function count(f) { var n = 0; cards.forEach(function (c) { if (has(c, f)) n++; }); return n; }
+  allBtn.querySelector('.jz-count').textContent = ' ' + count('all');
+  Array.prototype.forEach.call(sel.querySelectorAll('option:not([value=""])'), function (o) {
+    o.textContent = o.textContent + ' (' + count(o.value) + ')';
   });
+  // Card tags: top-right of the card when the image column is taller than the text,
+  // otherwise floated right on the first line of the text.
+  function placeTags() {
+    cards.forEach(function (c) {
+      var img = c.querySelector('.paper-box-image'), txt = c.querySelector('.paper-box-text');
+      if (!img || !txt || c.style.display === 'none') return;
+      c.classList.remove('jz-tags-top');
+      var tg = c.querySelector('.jz-card-tags');
+      var a = img.getBoundingClientRect(), b = txt.getBoundingClientRect();
+      var room = b.top - c.getBoundingClientRect().top;           // free space above the text
+      var need = (tg ? tg.offsetHeight : 20) + 16;
+      if (b.left >= a.right - 1 && a.height > b.height && room >= need) c.classList.add('jz-tags-top');
+    });
+  }
   function apply(f) {
     var shown = 0;
     cards.forEach(function (c) { var ok = has(c, f); c.style.display = ok ? '' : 'none'; if (ok) shown++; });
-    buttons.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-filter') === f); });
+    allBtn.classList.toggle('active', f === 'all');
+    sel.classList.toggle('active', f !== 'all');
+    sel.value = f === 'all' ? '' : f;
     document.getElementById('project-empty').style.display = shown ? 'none' : '';
+    placeTags();
   }
+  sel.addEventListener('change', function () { apply(sel.value); });
   document.addEventListener('click', function (e) {
     var el = e.target.closest('[data-filter]');
     if (el) apply(el.getAttribute('data-filter'));
   });
+  window.addEventListener('load', placeTags);
+  window.addEventListener('resize', placeTags);
+  placeTags();
   var m = /[?&]tag=([a-z]+)/.exec(window.location.search);
   if (m) apply(m[1]);
 })();

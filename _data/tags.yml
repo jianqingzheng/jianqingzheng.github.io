@@ -1,9 +1,11 @@
 # Research tags used in Research Vision, News and Selected Research Projects.
-# type: method (AI / statistics audience) | app (biomedical / robotics audience)
-# Render with: {% include tag.html t="spatial" %}   (add link=true to make it a project filter)
-spatial:
+# type: method (Structured & Reliable AI) | app (Biomedical Questions & Clinical Tasks)
+# Render with: {% include tag.html t="structured" %}
+#   link="true"    -> clickable, filters Selected Research Projects
+#   compact="true" -> icon only, full label expands on hover (used in News)
+structured:
   type: method
-  label: "Spatial & Generative AI"
+  label: "Structured AI"
   icon: fa-cubes
   desc: "Geometry- and physics-structured architectures, registration and deformation-centric generative models (D-Net, H-Net, RAN, DRDM)"
 reliable:
@@ -16,11 +18,6 @@ sciai:
   label: "Scientific AI"
   icon: fa-flask
   desc: "Knowledge-grounded reasoning and multi-agent systems for scientific discovery (MetaBCR, ImmuneAgent)"
-physical:
-  type: method
-  label: "Physical AI"
-  icon: fa-atom
-  desc: "AI shaped by the structure of physical sensing, robotic and computing systems (OCiC)"
 medimg:
   type: app
   label: "Medical Imaging"
@@ -30,7 +27,7 @@ surgery:
   type: app
   label: "Surgical Robotics"
   icon: fa-heartbeat
-  desc: "3D reconstruction, depth estimation and navigation for robot-assisted surgery and telesurgery"
+  desc: "3D reconstruction, depth estimation, navigation and low-latency telesurgery perception (OCiC)"
 immuno:
   type: app
   label: "Immunology & Biology"

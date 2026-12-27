@@ -1,7 +1,9 @@
 # <i class="fas fa-atom fa-spin"></i> Academic Services
 
+<div class="jz-service">
+
 <details>
-<summary style="cursor: pointer;">
+<summary>
 <b>Advisory Committee</b>
 </summary>
 <ul>
@@ -12,7 +14,7 @@
 </details>
 
 <details>
-<summary style="cursor: pointer;">
+<summary>
 <b>Editorial Board </b>
 </summary>
 <ul>
@@ -26,7 +28,7 @@
 </details>
 
 <details>
-<summary style="cursor: pointer;">
+<summary>
 <b>Area Chair</b>
 </summary>
 <ul>
@@ -36,7 +38,7 @@
 </details>
 
 <details>
-<summary style="cursor: pointer;">
+<summary>
 <b>Organizer </b>
 </summary>
 <ul>
@@ -53,7 +55,7 @@ the 28th-43th <a href="http://www.olsa.life/">Oxford Life Science Association</a
 </details>
 
 <details>
-<summary style="cursor: pointer;">
+<summary>
 <b>Session Chair</b>
 </summary>
 <ul>
@@ -62,7 +64,7 @@ the 28th-43th <a href="http://www.olsa.life/">Oxford Life Science Association</a
 </details>
 
 <details>
-<summary style="cursor: pointer;">
+<summary>
 <b>Journal Reviewer </b>
 </summary>
 <ul>
@@ -87,7 +89,7 @@ the 28th-43th <a href="http://www.olsa.life/">Oxford Life Science Association</a
 </details>
 
 <details>
-<summary style="cursor: pointer;">
+<summary>
 <b>Conference Reviewer </b>
 </summary>
 <ul>
@@ -104,3 +106,5 @@ the 28th-43th <a href="http://www.olsa.life/">Oxford Life Science Association</a
 <li> UK-RAS Network Conference on Robotics and Autonomous Systems (UK-RAS) 2019</li>
 </ul>
 </details>
+
+</div>

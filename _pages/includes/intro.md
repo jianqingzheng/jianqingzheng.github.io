@@ -7,7 +7,6 @@
 {% assign url_hindex = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio_hindex.json" %}
 {% assign url_i10 = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio_i10.json" %}
 
-# <i class="fas fa-lightbulb"></i> Research Vision
 
 <p class="jz-lead">
 <b>Beyond purely data-driven learning.</b>

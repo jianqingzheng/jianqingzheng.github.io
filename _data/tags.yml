@@ -15,7 +15,7 @@ reliable:
   desc: "Quantifying, predicting and recalibrating model performance under distribution shift (CaliPPer)"
 sciai:
   type: method
-  label: "AI Agent & System"
+  label: "AI Agent/System"
   icon: fa-robot
   desc: "Knowledge-grounded reasoning, AI agents and multi-agent systems for scientific discovery (MetaBCR, ImmuneAgent)"
 medimg:

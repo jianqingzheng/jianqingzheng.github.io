@@ -34,6 +34,37 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 </div>
 </div>
 
+<div class='paper-box' data-tags="sciai immuno">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">J Autoimmun</div><div class="jz-fig-media">
+<img src="images/pubs/web/clonotrace-fig1.jpg" loading="lazy" alt="" width="900" height="665" title="ClonoTrace: BCR sequence embedding, BCR maturation score and transcriptome embedding fused for B cell trajectory inference.">
+</div><div class="jz-fig-hint"></div></div></div>
+<div class='paper-box-text' markdown="1">
+<div class="jz-card-tags">{% include tag.html t="sciai" %}{% include tag.html t="immuno" %}</div>
+
+[ClonoTrace: Multimodal computational framework resolves B cell maturation in autoimmunity and ageing](https://doi.org/10.1016/j.jaut.2026.103609)
+{: .jz-title}
+
+<div class="inline-container">
+<a href="https://doi.org/10.1016/j.jaut.2026.103609"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.jaut.2026.103609-darkyellow" alt="DOI"></a>
+<a href="https://github.com/alice-svg/ClonoTrace"><img src="https://img.shields.io/github/stars/alice-svg/ClonoTrace?style=social&label=Code+★" alt="code"></a>
+</div>
+
+H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding author">*</abbr>, M. Zhang<abbr title="equal contribution">†</abbr>, B. Zhang, Q. Lu, **J. Q. Zheng**<abbr title="co-corresponding author">*</abbr>, X. Cao<abbr title="co-corresponding author">*</abbr>
+
+- A **receptor-informed trajectory inference** framework that fuses **BCR sequence maturation** with single-cell transcriptomics to trace how B cells develop in health and disease.
+
+<div class="small-box">
+<ul>
+	<li>- BCR sequences are embedded with an antibody language model and scored by a continuous maturation quality score (SHM, isotype, clonal expansion). </li>
+	<li>- Gated fusion of BCR and transcriptomic kernels guides pseudotime and fate probabilities. </li>
+	<li>- Closer agreement with canonical ordering than Monocle 3 and Dandelion in fetal B cell and germinal centre development. </li>
+	<li>- In SLE, reveals a memory B cell extrafollicular route to pathogenic DN2 cells, with ZEB2 induction and BACH2 decline. </li>
+	<li>- In healthy ageing, resolves three candidate age-associated B cell maturation routes via a DN2-associated state. </li>
+</ul>
+</div>
+</div>
+</div>
+
 <div class='paper-box' data-tags="reliable immuno">
 <div class='paper-box-image'><div class="jz-fig"><div class="badge">Preprint 2026</div><div class="jz-fig-media">
 <img src="images/pubs/web/calipper-fig1.jpg" loading="lazy" alt="" width="900" height="815" title="The CaliPPer framework: Sample-to-Domain Distance, performance degradation curve and Bayesian recalibration.">

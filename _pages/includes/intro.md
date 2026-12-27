@@ -12,6 +12,7 @@
 <b>Beyond purely data-driven learning.</b>
 I am a Postdoctoral Researcher at the <a href='https://www.camsoxford.ox.ac.uk'>CAMS-Oxford Institute</a>, University of Oxford, working on <b>structured and reliable AI</b>.
 My research asks how structured knowledge beyond observed data (geometric, physical, probabilistic and scientific) can shape the representations, generative processes, inference and decisions of learning systems, making them more <b>expressive</b>, <b>generalisable</b>, <b>controllable</b> and <b>reliable</b>.
+I bring these methods to <b>biomedicine</b>: modelling virtual anatomy in medical imaging, perception for surgical robotics, and antibody and immune-repertoire analysis in immunology, where data are scarce, heterogeneous and safety-critical.
 </p>
 
 <div class="jz-vision">

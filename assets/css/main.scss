@@ -442,12 +442,15 @@ a.jz-tag:hover { filter: brightness(1.3); }
 }
 .jz-desc { color: #555; display: none; }
 // Expanded: hover anywhere on the two panels (desktop) or tap (touch)
-.jz-vision-col:hover, .jz-vision-col.jz-open {
+// Touch screens keep :hover "stuck" after a tap, so hover-expand only where a real hover exists
+@mixin jz-vision-open {
     li { flex-basis: 100%; }
     ul { gap: 0.45em; }
     .jz-desc { display: block; margin-top: 1px; animation: jz-fade-in 0.25s ease; }
     .jz-vision-head::after { transform: rotate(-135deg); top: 0.65em; }
 }
+@media (hover: hover) { .jz-vision-col:hover { @include jz-vision-open; } }
+.jz-vision-col.jz-open { @include jz-vision-open; }
 .jz-vision-col { cursor: default; }
 @media (hover: none) { .jz-vision-col { cursor: pointer; } }
 

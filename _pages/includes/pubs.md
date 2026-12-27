@@ -5,7 +5,7 @@
 <h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<span class="jz-proj-filter" id="project-filter"><i class="fas fa-filter" aria-hidden="true"></i><select id="project-select" aria-label="Filter projects by tag"><option value="all" selected>All</option><optgroup label="Methodology">{% for t in site.data.tags %}{% if t[1].type == "method" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup><optgroup label="Applications">{% for t in site.data.tags %}{% if t[1].type == "app" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup></select></span></h1>
 
 <div class='paper-box' data-tags="surgery sciai">
-<div class='paper-box-image'><div class="jz-fig"><div class="badge">Nat Commun (IF:18.1)</div><div class="jz-fig-media">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Nat Commun</div><div class="jz-fig-media">
 <img src="images/pubs/web/ocic-fig1.jpg" loading="lazy" alt="" width="900" height="850" title="Optical Computation-in-Communication (OCiC) for low-latency telesurgery perception.">
 </div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
@@ -35,7 +35,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 </div>
 
 <div class='paper-box' data-tags="reliable immuno">
-<div class='paper-box-image'><div class="jz-fig"><div class="badge">Preprint 2026 (under review)</div><div class="jz-fig-media">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Preprint 2026 · Under review</div><div class="jz-fig-media">
 <img src="images/pubs/web/calipper-fig1.jpg" loading="lazy" alt="" width="900" height="815" title="The CaliPPer framework: Sample-to-Domain Distance, performance degradation curve and Bayesian recalibration.">
 </div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
@@ -65,7 +65,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 </div>
 
 <div class='paper-box' data-tags="structured medimg">
-<div class='paper-box-image'><div class="jz-fig"><div class="badge">Med Image Anal (IF:13.8)</div><div class="jz-fig-media">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Med Image Anal</div><div class="jz-fig-media">
 <img src="images/pubs/web/DRDM-graphic_abstract.jpg" loading="lazy" alt="" width="900" height="346" title="The graphic abstract of Deformation-Recovery Diffusion Model.">
 <span class="jz-m" style="width:100%"><video muted loop playsinline preload="none" poster="images/pubs/web/drdm_demo-poster.jpg" data-src="images/pubs/web/drdm_demo.mp4" width="480" height="482" title="An examplar DRDM result"></video></span>
 </div><div class="jz-fig-hint"></div></div></div>
@@ -101,7 +101,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 
 
 <div class='paper-box' data-tags="structured medimg">
-<div class='paper-box-image'><div class="jz-fig"><div class="badge">Med Image Anal (IF:13.8)</div><div class="jz-fig-media">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Med Image Anal</div><div class="jz-fig-media">
 <img src="images/pubs/web/RAN-graphic_abstract.jpg" loading="lazy" alt="" width="900" height="344" title="The graphic abstract of Residual Aligner Network.">
 <span class="jz-m" style="width:100%"><video muted loop playsinline preload="none" poster="images/pubs/web/deformable_reg-poster.jpg" data-src="images/pubs/web/deformable_reg.mp4" width="896" height="720" title="An examplar deformable registration result"></video></span>
 </div><div class="jz-fig-hint"></div></div></div>
@@ -143,7 +143,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 </div>
 
 <div class='paper-box' data-tags="structured medimg">
-<div class='paper-box-image'><div class="jz-fig"><div class="badge">CMIG (IF:7.4) + MICCAIW 2020</div><div class="jz-fig-media">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">CMIG + MICCAIW 2020</div><div class="jz-fig-media">
 <img src="images/pubs/web/dnet-graphic_abstract.jpg" loading="lazy" alt="" width="900" height="359" title="D-net can align two CT volume from arbitrary orientation.">
 <img src="images/pubs/web/cartilage_area.jpg" loading="lazy" alt="" width="900" height="611" title="The subtraction between aligned CT scans with and without contrast enhancement highlights the cartilage area.">
 </div><div class="jz-fig-hint"></div></div></div>
@@ -267,7 +267,7 @@ B. Huang, **J. Q. Zheng**, A. Nguyen, C. Xu, I. Gkouzionis, K. Vyas, D. Tuch, S.
 
 
 <div class='paper-box' data-tags="sciai immuno">
-<div class='paper-box-image'><div class="jz-fig"><div class="badge">Cell Research (IF:46.3)</div><div class="jz-fig-media">
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Cell Research</div><div class="jz-fig-media">
 <img src="images/pubs/web/xbcrnet.jpg" loading="lazy" alt="" width="900" height="1502">
 </div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">

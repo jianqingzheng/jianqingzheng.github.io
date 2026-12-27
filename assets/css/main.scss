@@ -465,6 +465,80 @@ a.jz-tag:hover { filter: brightness(1.3); }
 }
 .jz-empty { color: #7a8288; font-style: italic; }
 
+// ---- Card figures: collapsible long columns, hover-to-play motion ----
+.jz-fig { position: relative; width: 100%; max-width: 400px; }
+.jz-fig .badge { z-index: 2; }
+.jz-fig-media {
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    line-height: 0;
+    img, video {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        box-shadow: 1.5px -1.5px 4px 0px #777;
+        object-fit: cover;
+        margin-bottom: 4px;
+    }
+}
+.jz-m {
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+    cursor: pointer;
+    &::after {                       // small play badge, hidden while playing
+        content: "\25B6";
+        position: absolute;
+        right: 6px;
+        bottom: 10px;
+        width: 22px;
+        height: 22px;
+        line-height: 22px;
+        text-align: center;
+        font-size: 10px;
+        color: #fff;
+        background: rgba(0, 0, 0, 0.55);
+        border-radius: 50%;
+        transition: opacity 0.2s;
+        pointer-events: none;
+    }
+    &.jz-playing::after { opacity: 0; }
+}
+.jz-fig.jz-collapsible { cursor: pointer; }
+.jz-fig.jz-collapsed .jz-fig-media::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 60px;
+    background: linear-gradient(to bottom, rgba(247, 249, 249, 0), #F7F9F9);
+    pointer-events: none;
+}
+.jz-fig-hint {
+    display: none;
+    position: absolute;
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+    z-index: 3;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #fff;
+    background: rgba(34, 52, 77, 0.88);
+    padding: 1px 10px;
+    border-radius: 10px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+.jz-fig.jz-collapsible .jz-fig-hint { display: block; }
+.jz-fig.jz-collapsible:hover .jz-fig-hint { opacity: 1; }
+@media (hover: none) {
+    .jz-fig.jz-collapsed .jz-fig-hint { opacity: 1; }   // touch screens: always show the hint
+}
+
+
 @media (max-width: 600px) {
     .jz-proj-filter { float: none; display: block; margin-top: 0.3em; }
 }

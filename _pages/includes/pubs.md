@@ -5,10 +5,10 @@
 <h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<span class="jz-proj-filter" id="project-filter"><select id="project-select" aria-label="Filter projects by tag"><option value="all" selected>All</option><optgroup label="Methodology">{% for t in site.data.tags %}{% if t[1].type == "method" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup><optgroup label="Applications">{% for t in site.data.tags %}{% if t[1].type == "app" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup></select></span></h1>
 
 <div class='paper-box' data-tags="structured medimg">
-<div class='paper-box-image'><div><div class="badge">Med Image Anal (IF:13.8)</div>
-<img src='images/pubs/DRDM-graphic_abstract.png' alt="sym" width="100%" title="The graphic abstract of Deformation-Recovery Diffusion Model.">
-<img src='images/pubs/drdm_demo.gif' loading="lazy" alt="sym" width="100%" title="An examplar DRDM result">
-</div></div>
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Med Image Anal (IF:13.8)</div><div class="jz-fig-media">
+<img src="images/pubs/web/DRDM-graphic_abstract.jpg" loading="lazy" alt="" width="900" height="346" title="The graphic abstract of Deformation-Recovery Diffusion Model.">
+<span class="jz-m" style="width:100%"><video muted loop playsinline preload="none" poster="images/pubs/web/drdm_demo-poster.jpg" data-src="images/pubs/web/drdm_demo.mp4" width="480" height="482" title="An examplar DRDM result"></video></span>
+</div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
@@ -40,10 +40,10 @@
 
 
 <div class='paper-box' data-tags="structured medimg">
-<div class='paper-box-image'><div><div class="badge">Med Image Anal (IF:13.8)</div>
-<img src='images/pubs/RAN-graphic_abstract.jpg' alt="sym" width="100%" title="The graphic abstract of Residual Aligner Network.">
-<img src='images/pubs/deformable_reg.gif' loading="lazy" alt="sym" width="100%" title="An examplar deformable registration result">
-</div></div>
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Med Image Anal (IF:13.8)</div><div class="jz-fig-media">
+<img src="images/pubs/web/RAN-graphic_abstract.jpg" loading="lazy" alt="" width="900" height="344" title="The graphic abstract of Residual Aligner Network.">
+<span class="jz-m" style="width:100%"><video muted loop playsinline preload="none" poster="images/pubs/web/deformable_reg-poster.jpg" data-src="images/pubs/web/deformable_reg.mp4" width="896" height="720" title="An examplar deformable registration result"></video></span>
+</div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
@@ -81,9 +81,10 @@
 </div>
 
 <div class='paper-box' data-tags="structured medimg">
-<div class='paper-box-image'><div><div class="badge">CMIG (IF:7.4) + MICCAIW 2020</div>
-<img src='images/pubs/dnet-graphic_abstract.jpg' alt="sym" width="100%" title="D-net can align two CT volume from arbitrary orientation.">
-<img src='images/pubs/cartilage_area.jpg' alt="sym" width="100%" title="The subtraction between aligned CT scans with and without contrast enhancement highlights the cartilage area."></div></div>
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">CMIG (IF:7.4) + MICCAIW 2020</div><div class="jz-fig-media">
+<img src="images/pubs/web/dnet-graphic_abstract.jpg" loading="lazy" alt="" width="900" height="359" title="D-net can align two CT volume from arbitrary orientation.">
+<img src="images/pubs/web/cartilage_area.jpg" loading="lazy" alt="" width="900" height="611" title="The subtraction between aligned CT scans with and without contrast enhancement highlights the cartilage area.">
+</div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
@@ -114,9 +115,10 @@
 </div>
 
 <div class='paper-box' data-tags="structured medimg">
-<div class='paper-box-image'><div><div class="badge">ICRA 2020</div>
-<img src='images/pubs/125.gif' loading="lazy" alt="sym" width="49%" title="The dilation setting (1,2,5...) in DeepLab results in a smaller receptive field even though with more layers.">
-<img src='images/pubs/139.gif' loading="lazy" id="acnn_rf" alt="sym" width="49%" title="Our dilation setting (1,3,9...) in ACNN results in a larger receptive field with fewer layers."></div></div>
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">ICRA 2020</div><div class="jz-fig-media">
+<span class="jz-m" style="width:49%"><img src="images/pubs/web/125-poster.jpg" data-gif="images/pubs/125.gif" alt="" width="512" height="512" title="The dilation setting (1,2,5...) in DeepLab results in a smaller receptive field even though with more layers."></span>
+<span class="jz-m" style="width:49%"><img src="images/pubs/web/139-poster.jpg" data-gif="images/pubs/139.gif" alt="" width="512" height="512" title="Our dilation setting (1,3,9...) in ACNN results in a larger receptive field with fewer layers." id="acnn_rf"></span>
+</div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="medimg" %}</div>
 
@@ -142,9 +144,10 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 
 
 <div class='paper-box' data-tags="structured surgery">
-<div class='paper-box-image'><div><div class="badge">ICRA 2019</div>
-<img src='images/pubs/demo-recover.gif' loading="lazy" alt="sym" width="50%" title="The 3D abdominal aortic center line recovered from one 2D X-ray image.">
-<img src='images/pubs/demo-visual.gif' loading="lazy" alt="sym" width="48%" title="How it looks like when a catheter moves along the recovered center line of aorta."></div></div>
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">ICRA 2019</div><div class="jz-fig-media">
+<span class="jz-m" style="width:50%"><video muted loop playsinline preload="none" poster="images/pubs/web/demo-recover-poster.jpg" data-src="images/pubs/web/demo-recover.mp4" width="524" height="484" title="The 3D abdominal aortic center line recovered from one 2D X-ray image."></video></span>
+<span class="jz-m" style="width:48%"><video muted loop playsinline preload="none" poster="images/pubs/web/demo-visual-poster.jpg" data-src="images/pubs/web/demo-visual.mp4" width="480" height="480" title="How it looks like when a catheter moves along the recovered center line of aorta."></video></span>
+</div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="surgery" %}</div>
 
@@ -168,8 +171,9 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 </div>
 
 <div class='paper-box' data-tags="structured surgery">
-<div class='paper-box-image'><div><div class="badge">MICCAI 2022</div>
-<img src='images/pubs/m3depth_framework.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">MICCAI 2022</div><div class="jz-fig-media">
+<img src="images/pubs/web/m3depth_framework.jpg" loading="lazy" alt="" width="900" height="442">
+</div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="jz-card-tags">{% include tag.html t="structured" %}{% include tag.html t="surgery" %}</div>
 
@@ -196,8 +200,9 @@ B. Huang, **J. Q. Zheng**, A. Nguyen, C. Xu, I. Gkouzionis, K. Vyas, D. Tuch, S.
 
 
 <div class='paper-box' data-tags="sciai immuno">
-<div class='paper-box-image'><div><div class="badge">Cell Research (IF:46.3)</div>
-<img src='images/pubs/xbcrnet.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-image'><div class="jz-fig"><div class="badge">Cell Research (IF:46.3)</div><div class="jz-fig-media">
+<img src="images/pubs/web/xbcrnet.jpg" loading="lazy" alt="" width="900" height="1502">
+</div><div class="jz-fig-hint"></div></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="jz-card-tags">{% include tag.html t="sciai" %}{% include tag.html t="immuno" %}</div>
 
@@ -274,20 +279,66 @@ H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="e
   Array.prototype.forEach.call(sel.querySelectorAll('option'), function (o) {
     o.textContent = o.textContent + ' (' + count(o.value) + ')';
   });
-  // Card tags: top-right of the card when the image column is taller than the text,
-  // otherwise floated right on the first line of the text.
-  function placeTags() {
-    cards.forEach(function (c) {
-      var img = c.querySelector('.paper-box-image'), txt = c.querySelector('.paper-box-text');
-      if (!img || !txt || c.style.display === 'none') return;
-      c.classList.remove('jz-tags-top');
-      var tg = c.querySelector('.jz-card-tags');
-      var a = img.getBoundingClientRect(), b = txt.getBoundingClientRect();
-      var room = b.top - c.getBoundingClientRect().top;           // free space above the text
-      var need = (tg ? tg.offsetHeight : 20) + 16;
-      if (b.left >= a.right - 1 && a.height > b.height && room >= need) c.classList.add('jz-tags-top');
-    });
+  // ---- Figures: collapse long image columns to the text height; click to expand ----
+  var canHover = window.matchMedia('(hover: hover)').matches;
+  function layoutFig(c) {
+    var fig = c.querySelector('.jz-fig'), media = fig && fig.querySelector('.jz-fig-media');
+    var txt = c.querySelector('.paper-box-text');
+    if (!media || !txt) return;
+    var full = media.scrollHeight;
+    var side = txt.getBoundingClientRect().left >= fig.getBoundingClientRect().right - 1;
+    var cap = Math.max(260, side ? txt.offsetHeight : media.offsetWidth * 0.75);
+    var long = full > cap + 60;
+    fig.classList.toggle('jz-collapsible', long);
+    if (!long) { media.style.maxHeight = ''; fig.classList.remove('jz-collapsed', 'jz-expanded'); return; }
+    if (!fig.classList.contains('jz-expanded')) fig.classList.add('jz-collapsed');
+    media.style.maxHeight = fig.classList.contains('jz-expanded') ? full + 'px' : cap + 'px';
+    fig.querySelector('.jz-fig-hint').textContent = fig.classList.contains('jz-expanded') ? 'Click to collapse' : 'Click to expand';
   }
+  // Card tags: top-right of the card when the image column is taller than the text,
+  // otherwise as the first row of the text column.
+  function placeTag(c) {
+    var img = c.querySelector('.paper-box-image'), txt = c.querySelector('.paper-box-text');
+    if (!img || !txt) return;
+    c.classList.remove('jz-tags-top');
+    var tg = c.querySelector('.jz-card-tags');
+    var a = img.getBoundingClientRect(), b = txt.getBoundingClientRect();
+    var room = b.top - c.getBoundingClientRect().top;
+    var need = (tg ? tg.offsetHeight : 20) + 16;
+    if (b.left >= a.right - 1 && a.height > b.height && room >= need) c.classList.add('jz-tags-top');
+  }
+  function placeTags() {
+    cards.forEach(function (c) { if (c.style.display === 'none') return; layoutFig(c); placeTag(c); });
+  }
+  document.querySelectorAll('.jz-fig').forEach(function (fig) {
+    fig.addEventListener('click', function () {
+      if (!fig.classList.contains('jz-collapsible')) return;
+      var ex = fig.classList.toggle('jz-expanded');
+      fig.classList.toggle('jz-collapsed', !ex);
+      var c = fig.closest('.paper-box'); layoutFig(c); setTimeout(function () { placeTag(c); }, 420);
+    });
+  });
+  // ---- Motion: static poster by default; play video / GIF on hover (tap on touch screens) ----
+  function play(m) {
+    var v = m.querySelector('video'), g = m.querySelector('img[data-gif]');
+    if (v) { if (!v.src) v.src = v.getAttribute('data-src'); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    if (g) { if (!g.dataset.poster) g.dataset.poster = g.src; g.src = g.getAttribute('data-gif'); }
+    m.classList.add('jz-playing');
+  }
+  function stop(m) {
+    var v = m.querySelector('video'), g = m.querySelector('img[data-gif]');
+    if (v) v.pause();
+    if (g && g.dataset.poster) g.src = g.dataset.poster;
+    m.classList.remove('jz-playing');
+  }
+  document.querySelectorAll('.jz-m').forEach(function (m) {
+    if (canHover) {
+      m.addEventListener('mouseenter', function () { play(m); });
+      m.addEventListener('mouseleave', function () { stop(m); });
+    } else {
+      m.addEventListener('click', function () { m.classList.contains('jz-playing') ? stop(m) : play(m); });
+    }
+  });
   function apply(f) {
     var shown = 0;
     cards.forEach(function (c) { var ok = has(c, f); c.style.display = ok ? '' : 'none'; if (ok) shown++; });

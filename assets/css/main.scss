@@ -418,14 +418,37 @@ a.jz-tag:hover { filter: brightness(1.3); }
     background: #fafbfc;
     &.method { border-top: 3px solid $jz-method; }
     &.app    { border-top: 3px solid $jz-app; }
-    ul { list-style: none; margin: 0.4em 0 0 0; padding: 0; }
-    li { margin-bottom: 0.45em; font-size: 0.9em; line-height: 1.45; }
+    ul { list-style: none; margin: 0.45em 0 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35em; }
+    li { flex: 0 0 auto; margin: 0; font-size: 0.9em; line-height: 1.45; }
 }
 .jz-vision-head {
     font-weight: bold;
+    position: relative;
+    padding-right: 1.2em;
     span { font-weight: normal; color: #7a8288; font-size: 0.85em; }
+    &::after {                                   // chevron hint, rotates when expanded
+        content: "";
+        position: absolute;
+        right: 0.2em;
+        top: 0.45em;
+        width: 6px;
+        height: 6px;
+        border-right: 1.6px solid #8a949b;
+        border-bottom: 1.6px solid #8a949b;
+        transform: rotate(45deg);
+        transition: transform 0.2s ease;
+    }
 }
-.jz-desc { color: #555; display: block; margin-top: 1px; }
+.jz-desc { color: #555; display: none; }
+// Expanded: hover anywhere on the two panels (desktop) or tap (touch)
+.jz-vision:hover, .jz-vision.jz-open {
+    .jz-vision-col li { flex-basis: 100%; }
+    .jz-vision-col ul { gap: 0.45em; }
+    .jz-desc { display: block; margin-top: 1px; animation: jz-fade-in 0.25s ease; }
+    .jz-vision-head::after { transform: rotate(-135deg); top: 0.65em; }
+}
+.jz-vision { cursor: default; }
+@media (hover: none) { .jz-vision { cursor: pointer; } }
 
 // Projects: tag filter dropdown on the section title row
 .jz-proj-filter {

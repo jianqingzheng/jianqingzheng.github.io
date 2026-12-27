@@ -30,6 +30,17 @@ I bring these methods to <b>biomedicine</b>: modelling virtual anatomy in medica
 </div>
 </div>
 
+<script>
+  // Touch devices have no hover: tap the panels to show or hide the topic details.
+  (function () {
+    var v = document.querySelector('.jz-vision');
+    if (!v) return;
+    v.addEventListener('click', function (e) {
+      if (e.target.closest('a')) return;
+      v.classList.toggle('jz-open');
+    });
+  })();
+</script>
 <div class="jz-bg-row">
 <div class="jz-cite"><i>Citation statistics:</i>
 <a href='https://scholar.google.com/citations?user=2bNsYR0AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>

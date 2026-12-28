@@ -669,6 +669,35 @@ body { line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoo
         a:hover { color: #2a5689; text-decoration: underline; text-decoration-color: rgba(42, 86, 137, 0.45); }
     }
     .small-box ul { color: #555c63; line-height: 1.5; }
+    // Authors: quieter meta line, own name stays prominent
+    .jz-authors {
+        font-size: 0.9em;
+        color: #6b737a;
+        margin: 0.4em 0 0.65em 0;
+        line-height: 1.5;
+        strong { color: #2b3138; }
+        abbr { color: #6b737a; }
+    }
+    // Key highlight: the one-sentence takeaway, with a navy accent bar
+    ul.jz-highlight {
+        list-style: none;
+        margin: 0 0 0.75em 0;
+        padding: 0.5em 0.8em;
+        border-left: 3px solid $jz-method;
+        border-radius: 0 4px 4px 0;
+        background: #eef1f5;
+        color: #2f363c;
+        line-height: 1.55;
+        li { margin: 0; }
+        strong { color: $jz-method; }
+    }
+    // Details box: same quiet frame as the vision panels
+    .small-box {
+        box-shadow: none;
+        border: 1px solid #e3e6e8;
+        border-radius: 4px;
+        background: #fff;
+    }
 }
 
 // ---------------------------------------------------------------

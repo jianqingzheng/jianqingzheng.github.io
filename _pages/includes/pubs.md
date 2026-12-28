@@ -20,8 +20,10 @@
 </div>
 
 R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<abbr title="co-corresponding author">*</abbr>, Y. Z. Lu, J. W. Cui, Q. Ren, Y. J. Yu, J. E. Wu, Z. Y. Wang, X. L. Lin, D. Zhang, M. Tang, C. Masouros, H. Liu, C. P. Liu<abbr title="co-corresponding author">*</abbr>
+{: .jz-authors}
 
 - AI inference is performed **within the optical communication link**, so computation and transmission no longer add up in latency, enabling **real-time AI perception for telesurgery**.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -50,8 +52,10 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 </div>
 
 H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding author">*</abbr>, M. Zhang<abbr title="equal contribution">†</abbr>, B. Zhang, Q. Lu, **J. Q. Zheng**<abbr title="co-corresponding author">*</abbr>, X. Cao<abbr title="co-corresponding author">*</abbr>
+{: .jz-authors}
 
 - A **receptor-informed trajectory inference** framework that fuses **BCR sequence maturation** with single-cell transcriptomics to trace how B cells develop in health and disease.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -81,8 +85,10 @@ H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding a
 </div>
 
 **J. Q. Zheng**<abbr title="equal contribution">†</abbr><abbr title="co-corresponding author">*</abbr>, H. Lou<abbr title="equal contribution">†</abbr>, Z. Yin<abbr title="equal contribution">†</abbr>, S. Farrar, Y. Zhou, E. Antoun, X. Cao<abbr title="co-corresponding author">*</abbr>, T. Dong<abbr title="co-corresponding author">*</abbr>
+{: .jz-authors}
 
 - A post-hoc framework that predicts **how well a binding-prediction model will perform on a new dataset**, and recalibrates its predictions **without new labels**.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -115,8 +121,10 @@ H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding a
 </div>
 
 **J. Q. Zheng**<abbr title="equal contribution">†</abbr>, Y. Mo<abbr title="equal contribution">†</abbr>, Y. Sun, J. Li, F. Wu, Z. Wang, T. Vincent, B. W. Papiez
+{: .jz-authors}
 
 - This is the **first study** to explore diverse deformation generation for one specific image without an atlas image.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -158,8 +166,10 @@ H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding a
 </div>
 
 **J. Q. Zheng**, Z. Wang, B. Huang, N. H. Lim, B. W. Papiez
+{: .jz-authors}
 
 - This is the **first quantitative investigation** of deep learning methods for **discontinuous deformable registration**.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -189,8 +199,10 @@ H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding a
 </div>
 
 Y. Zhang, **J. Q. Zheng**, M. Chappell<abbr title="corresponding author">*</abbr>
+{: .jz-authors}
 
 - A VAE-like network that performs **Bayesian parameter and uncertainty estimation** for **any non-linear forward model**, amortising inference across voxels and datasets.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -224,8 +236,10 @@ Y. Zhang, **J. Q. Zheng**, M. Chappell<abbr title="corresponding author">*</abbr
 [![arXiv](https://img.shields.io/badge/arXiv-2101.10248-b31b1b.svg)](https://arxiv.org/abs/2101.10248)
 
 **J. Q. Zheng**, N. H. Lim, B. W. Papiez
+{: .jz-authors}
 
 - It is the **earliest work** that applies the **attention mechanism** to **image registration**, enabling **sub-voxel errors** even from an arbitrary initial orientation.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -255,8 +269,10 @@ Y. Zhang, **J. Q. Zheng**, M. Chappell<abbr title="corresponding author">*</abbr
 [![](https://img.shields.io/github/stars/XiaoYunZhou27/ACNN?style=social&label=Code+★)](https://github.com/XiaoYunZhou27/ACNN)
 
 X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="equal contribution">†</abbr>, P. Li, G. Z. Yang
+{: .jz-authors}
 
 - A **pooling-free network structure** is proposed to achieve **full-resolution** feature processing using a **theoretically optimal dilation setting** for a larger receptive field, which achieves a **higher accuracy** even with **fewer parameters**.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -285,8 +301,10 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 [![code](https://img.shields.io/github/stars/jianqingzheng/path_planning_for_FEVAR?style=social&label=Code+★)](https://github.com/jianqingzheng/path_planning_for_FEVAR)
 
 **J. Q. Zheng**, X. Y. Zhou, C. Riga, G. Z. Yang
+{: .jz-authors}
 
 - The first **real-time framework** of 3D intra-operative AAA skeleton instantiation from a single 2D AAA fluoroscopic image is proposed for **3D robotic path planning**, achieving **sub-pixel error** in the clinical data.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>
@@ -313,6 +331,7 @@ X. Y. Zhou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr titl
 [![code](https://img.shields.io/github/stars/br0202/SL-Decoder?style=social&label=Data+★)](https://github.com/br0202/SL-Decoder)
 
 B. Huang, **J. Q. Zheng**, A. Nguyen, C. Xu, I. Gkouzionis, K. Vyas, D. Tuch, S. Giannarou, D. S. Elson
+{: .jz-authors}
 
 <div class="small-box">
 <ul>
@@ -363,8 +382,10 @@ B. Huang, **J. Q. Zheng**, A. Nguyen, C. Xu, I. Gkouzionis, K. Vyas, D. Tuch, S.
 </div>
 
 H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="equal contribution">†</abbr>, X. Fang, Z. Liang, M. Zhang, Y. Chen, C. Wang, and X. Cao. 
+{: .jz-authors}
 
 - The **first** deep learning method is proposed for predicting **cross-reactive antibodies**, using <a href="/#acnn_rf">ACNN</a> structure for feature extraction.
+{: .jz-highlight}
 
 <div class="small-box">
 <ul>

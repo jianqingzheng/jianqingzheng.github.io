@@ -675,6 +675,18 @@ body { line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoo
         color: #6b737a;
         margin: 0.4em 0 0.65em 0;
         line-height: 1.5;
+        // one line; extra authors scroll sideways
+        white-space: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: thin;
+        scrollbar-color: #c9cfd3 transparent;
+        &::-webkit-scrollbar { height: 4px; }
+        &::-webkit-scrollbar-thumb { background: #c9cfd3; border-radius: 2px; }
+        // fade at the edge(s) that still hide names
+        &.jz-more-right { -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+        &.jz-more-left { -webkit-mask-image: linear-gradient(to left, #000 85%, transparent); mask-image: linear-gradient(to left, #000 85%, transparent); }
+        &.jz-more-left.jz-more-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); }
         strong { color: #2b3138; }
         abbr { color: #6b737a; }
     }

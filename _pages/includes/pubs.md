@@ -509,3 +509,18 @@ H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="e
   if (m) apply(m[1]);
 })();
 </script>
+
+<script>
+  // Author lines stay on one line; fade whichever edge still hides names.
+  (function () {
+    function upd(el) {
+      var max = el.scrollWidth - el.clientWidth;
+      el.classList.toggle('jz-more-right', el.scrollLeft < max - 2);
+      el.classList.toggle('jz-more-left', el.scrollLeft > 2);
+    }
+    var els = document.querySelectorAll('.jz-authors');
+    els.forEach(function (el) { el.addEventListener('scroll', function () { upd(el); }, { passive: true }); upd(el); });
+    window.addEventListener('resize', function () { els.forEach(upd); });
+    window.addEventListener('load', function () { els.forEach(upd); });
+  })();
+</script>

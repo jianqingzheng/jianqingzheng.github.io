@@ -57,7 +57,7 @@
 <div class="bottom_box" >
 	<ul class="events">
 		<li data-date="2026/12">: 
-		[Call for Paper!] <b>NeurIPS 2026</b> <a href="https://physworld-org.github.io/physworld.github.io/">1st Workshop on Physical World AI (PhysWorldAI)</a> will be held in Atlanta USA.
+		Co-organised the <a href="https://physworld-org.github.io/physworld.github.io/">1st Workshop on Physical World AI (PhysWorldAI)</a> at <b>NeurIPS 2026</b>, held in Atlanta, USA.
 		</li>
 		<li data-date="2026/08">: 
 		{% include tag.html t="surgery" compact="true" %}{% include tag.html t="sciai" compact="true" %} One journal paper accepted by <abbr title="impact factor: 18.1 (Q1)"><i>Nature Communications</i></abbr>.

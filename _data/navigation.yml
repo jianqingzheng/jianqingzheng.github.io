@@ -6,7 +6,7 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Publications"
+  - title: "Research"
 #    url: "/#-selected-publications-google-scholar"
 #    url: "/#-selected-publications"
     url: "/#-publications"

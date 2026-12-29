@@ -492,6 +492,7 @@ a.jz-tag:hover { filter: brightness(1.3); }
             background-color: $jz-app;
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23ffffff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
         }
+        &.active.is-method { border-color: $jz-method; background-color: $jz-method; }
         option, optgroup { color: #333; background: #fff; }
         optgroup { color: #7a8288; font-style: normal; }
     }

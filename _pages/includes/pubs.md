@@ -492,8 +492,10 @@ H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="e
   function apply(f) {
     var shown = 0;
     cards.forEach(function (c) { var ok = has(c, f); c.style.display = ok ? '' : 'none'; if (ok) shown++; });
-    sel.classList.toggle('active', f !== 'all');
     sel.value = f;
+    sel.classList.toggle('active', f !== 'all');
+    var opt = sel.options[sel.selectedIndex];
+    sel.classList.toggle('is-method', !!opt && opt.parentNode.label === 'Methodology');
     document.getElementById('project-empty').style.display = shown ? 'none' : '';
     placeTags();
   }

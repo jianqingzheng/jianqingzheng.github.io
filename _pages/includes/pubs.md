@@ -2,7 +2,7 @@
   <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
 </head>
 
-<h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research Projects<span class="jz-proj-filter" id="project-filter"><i class="fas fa-filter" aria-hidden="true"></i><select id="project-select" aria-label="Filter projects by tag"><option value="all" selected>All</option><optgroup label="Methodology">{% for t in site.data.tags %}{% if t[1].type == "method" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup><optgroup label="Applications">{% for t in site.data.tags %}{% if t[1].type == "app" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup></select></span></h1>
+<h1 id="-publications"><i class="fas fa-brain fa-spin"></i> Selected Research<span class="jz-proj-filter" id="project-filter"><button type="button" class="jz-filter-clear" id="project-clear" title="Clear filter (show all)" aria-label="Clear filter" disabled><i class="fas fa-filter" aria-hidden="true"></i><span class="jz-x" aria-hidden="true">&times;</span></button><select id="project-select" aria-label="Filter projects by tag"><option value="all" selected>All</option><optgroup label="Methodology">{% for t in site.data.tags %}{% if t[1].type == "method" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup><optgroup label="Applications">{% for t in site.data.tags %}{% if t[1].type == "app" %}<option value="{{ t[0] }}">{{ t[1].label }}</option>{% endif %}{% endfor %}</optgroup></select></span></h1>
 
 <div class='paper-box' data-tags="surgery sciai">
 <div class='paper-box-image'><div class="jz-fig"><div class="badge">Nat Commun</div><div class="jz-fig-media">
@@ -495,11 +495,15 @@ H. Lou<abbr title="equal contribution">†</abbr>, **J. Q. Zheng**<abbr title="e
     sel.value = f;
     sel.classList.toggle('active', f !== 'all');
     var opt = sel.options[sel.selectedIndex];
-    sel.classList.toggle('is-method', !!opt && opt.parentNode.label === 'Methodology');
+    var isM = !!opt && opt.parentNode.label === 'Methodology';
+    sel.classList.toggle('is-method', isM);
+    var clr = document.getElementById('project-clear');
+    if (clr) { clr.disabled = (f === 'all'); clr.classList.toggle('active', f !== 'all'); clr.classList.toggle('is-method', isM); }
     document.getElementById('project-empty').style.display = shown ? 'none' : '';
     placeTags();
   }
   sel.addEventListener('change', function () { apply(sel.value); });
+  document.getElementById('project-clear').addEventListener('click', function () { apply('all'); });
   document.addEventListener('click', function (e) {
     var el = e.target.closest('[data-filter]');
     if (el) apply(el.getAttribute('data-filter'));

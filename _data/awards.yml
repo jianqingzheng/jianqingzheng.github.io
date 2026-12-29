@@ -1,0 +1,48 @@
+# Awards and travel grants shown as small inline markers (see _includes/award.html).
+# Source: CV, sections/awards.tex
+kennedy:
+  name: "Kennedy Trust Prize Studentship"
+  org: "The Kennedy Trust for Rheumatology Research"
+  year: "2019–23"
+  note: "Fewer than 6 awarded per year"
+cscphd:
+  name: "Outstanding PhD Student Award"
+  org: "China Scholarship Council"
+  year: "2024"
+  note: "About 50 awarded in the UK"
+gbcet:
+  name: "GBCET Chinese Student Award"
+  org: "Great Britain-China Educational Trust"
+  year: "2022"
+  note: "Merit-based"
+hamlyn:
+  name: "Helen Hamlyn Scholarship"
+  org: "The Helen Hamlyn Trust, Hamlyn Centre"
+  year: "2017–18"
+  note: "About 4 awarded per year"
+liverpool:
+  name: "Tuition Scholarship"
+  org: "University of Liverpool"
+  year: "2015–17"
+  note: "Top 5% of the department"
+cvpr_or:
+  name: "Outstanding Reviewer Award"
+  org: "IEEE/CVF CVPR"
+  year: "2025"
+  note: "711 of 12,593 reviewers"
+ieee_ras:
+  name: "IEEE-RAS Travel Grant"
+  org: "IEEE Robotics and Automation Society"
+  year: "2026"
+lockey:
+  name: "The Lockey Fund"
+  org: "University of Oxford"
+  year: "2026"
+alice_horsman:
+  name: "Alice Horsman Fund"
+  org: "Somerville College, University of Oxford"
+  year: "2024"
+barbara_craig:
+  name: "Barbara Craig Grant"
+  org: "Somerville College, University of Oxford"
+  year: "2021"

@@ -36,6 +36,11 @@ I bring these methods to <b>biomedicine</b>: modelling virtual anatomy in medica
     function place(a) {
       var p = a.querySelector('.jz-award-pop'); if (!p) return;
       p.style.marginLeft = '0px';
+      a.classList.remove('jz-below');
+      // not enough room above (fixed top menu, or a scrolling box such as News)? open below instead
+      var top = 70, box = a.closest('.bottom_box, ul.events');
+      if (box) top = Math.max(top, box.getBoundingClientRect().top + 4);
+      if (p.getBoundingClientRect().top < top) a.classList.add('jz-below');
       var r = p.getBoundingClientRect(), pad = 8, dx = 0;
       if (r.left < pad) dx = pad - r.left;
       else if (r.right > window.innerWidth - pad) dx = (window.innerWidth - pad) - r.right;
@@ -70,9 +75,9 @@ I bring these methods to <b>biomedicine</b>: modelling virtual anatomy in medica
 <details>
 <summary><b>Background</b></summary>
 <p>
-I obtained a DPhil degree{% include award.html name="Kennedy Trust Prize Studentship" org="The Kennedy Trust for Rheumatology Research" year="2019" note="Fewer than 6 awarded per year" %} at the <a href='https://www.kennedy.ox.ac.uk'>Kennedy institute</a>, University of Oxford, under the supervision of <a href='https://www.kennedy.ox.ac.uk/team/tonia-vincent'>Prof. Tonia Vincent</a>, <a href='https://scholar.google.co.uk/citations?user=jMFx-usAAAAJ'>Dr. Ngee Han Lim</a> and <a href='https://www.bdi.ox.ac.uk/Team/bartek-papiez'>Prof. Bartlomiej W. Papiez</a>, 
-a MRes degree{% include award.html name="Helen Hamlyn Scholarship" org="The Helen Hamlyn Trust, Hamlyn Centre" year="2017" note="About 4 awarded per year" %} at the <a href='https://www.imperial.ac.uk/hamlyn-centre'>Hamlyn Center for Robotic Surgery</a>, Imperial College London, under the supervision of <a href='https://imr.sjtu.edu.cn/en/ab_lead/210.html'>Prof. Guang-Zhong Yang</a>, 
-and a BEng degree{% include award.html name="Tuition Scholarship" org="University of Liverpool" year="2015" note="Top 5% of the department" %} at University of Liverpool, with my final year project supervised by <a href='https://www.liverpool.ac.uk/electrical-engineering-and-electronics/staff/lin-jiang/'>Dr. Lin Jiang</a> and my second year project supervised by <a href='https://gr.xjtu.edu.cn/web/shusenyang'>Prof. Shusen Yang</a>.
+I obtained a DPhil degree{% include award.html ids="kennedy,cscphd,gbcet" %} at the <a href='https://www.kennedy.ox.ac.uk'>Kennedy institute</a>, University of Oxford, under the supervision of <a href='https://www.kennedy.ox.ac.uk/team/tonia-vincent'>Prof. Tonia Vincent</a>, <a href='https://scholar.google.co.uk/citations?user=jMFx-usAAAAJ'>Dr. Ngee Han Lim</a> and <a href='https://www.bdi.ox.ac.uk/Team/bartek-papiez'>Prof. Bartlomiej W. Papiez</a>, 
+a MRes degree{% include award.html ids="hamlyn" %} at the <a href='https://www.imperial.ac.uk/hamlyn-centre'>Hamlyn Center for Robotic Surgery</a>, Imperial College London, under the supervision of <a href='https://imr.sjtu.edu.cn/en/ab_lead/210.html'>Prof. Guang-Zhong Yang</a>, 
+and a BEng degree{% include award.html ids="liverpool" %} at University of Liverpool, with my final year project supervised by <a href='https://www.liverpool.ac.uk/electrical-engineering-and-electronics/staff/lin-jiang/'>Dr. Lin Jiang</a> and my second year project supervised by <a href='https://gr.xjtu.edu.cn/web/shusenyang'>Prof. Shusen Yang</a>.
 </p>
 </details>
 </div>

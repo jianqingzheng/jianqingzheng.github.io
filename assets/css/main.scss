@@ -865,6 +865,11 @@ $jz-gold: #9a7428;
     b { display: block; color: #2b3138; font-size: 0.92em; }
     .jz-award-meta, .jz-award-note { display: block; font-size: 0.82em; color: #6b737a; }
     .jz-award-note { color: $jz-gold; }
+    .jz-award-item { display: block; }
+    .jz-award-item + .jz-award-item { margin-top: 0.45em; padding-top: 0.45em; border-top: 1px solid #eceff1; }
+    .jz-award-kind { display: block; margin-bottom: 0.25em; font-size: 0.72em; letter-spacing: 0.06em; text-transform: uppercase; color: #9aa3a9; }
 }
+.jz-travel > i { font-size: 0.72em; transform: rotate(-30deg); }
+.jz-award.jz-below .jz-award-pop { bottom: auto; top: calc(100% + 8px); border-top: 1px solid #e3e6e8; border-bottom: 3px solid $jz-gold; }
 @media (hover: hover) { .jz-award:hover .jz-award-pop { opacity: 1; visibility: visible; transform: translateX(-50%); } }
 .jz-award:focus-visible .jz-award-pop, .jz-award.jz-show .jz-award-pop { opacity: 1; visibility: visible; transform: translateX(-50%); }

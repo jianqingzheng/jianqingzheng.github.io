@@ -98,7 +98,7 @@ the 28th-43th <a href="http://www.olsa.life/">Oxford Life Science Association</a
 <li> International Conference on Learning Representations (ICLR) 2027</li>
 <li> Annual Conference on Neural Information Processing Systems (NeurIPS) 2026</li>
 <li> European Conference on Computer Vision (ECCV) 2022/2024, Springer</li>
-<li> IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2025</li>
+<li> IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2025/2027 {% include award.html name="Outstanding Reviewer Award" org="IEEE/CVF CVPR" year="2025" note="711 of 12,593 reviewers" %}</li>
 <li> IEEE/CVF International Conference on Computer Vision (ICCV) 2025</li>
 <li> IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2025</li>
 <li> IEEE International Conference on Robotics and Automation (ICRA) 2020/2025</li>

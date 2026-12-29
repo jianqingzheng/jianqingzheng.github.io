@@ -811,3 +811,58 @@ ul.jz-talks {
     &.invited { background: $jz-method; border-color: $jz-method; color: #fff; }
     &.oral { border-color: $jz-method; color: $jz-method; }
 }
+
+// ---------------------------------------------------------------
+// Award marker: small gold medal inline with the text; details on hover/tap
+// ---------------------------------------------------------------
+$jz-gold: #9a7428;
+.jz-award {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.25em;
+    height: 1.25em;
+    margin: 0 0.15em 0 0.25em;
+    vertical-align: -0.15em;
+    font-size: 0.85em;
+    color: $jz-gold;
+    background: #f6efdc;
+    border: 1px solid #e3d3a6;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    > i { font-size: 0.78em; }
+    &:hover, &:focus, &.jz-show { background: $jz-gold; border-color: $jz-gold; color: #fff; outline: none; }
+}
+.jz-award-pop {
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    z-index: 20;
+    width: max-content;
+    max-width: 260px;
+    transform: translateX(-50%) translateY(4px);
+    padding: 0.5em 0.75em;
+    font-size: 0.95rem;
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1.45;
+    text-align: left;
+    white-space: normal;
+    color: #3a4046;
+    background: #fff;
+    border: 1px solid #e3e6e8;
+    border-top: 3px solid $jz-gold;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+    b { display: block; color: #2b3138; font-size: 0.92em; }
+    .jz-award-meta, .jz-award-note { display: block; font-size: 0.82em; color: #6b737a; }
+    .jz-award-note { color: $jz-gold; }
+}
+@media (hover: hover) { .jz-award:hover .jz-award-pop { opacity: 1; visibility: visible; transform: translateX(-50%); } }
+.jz-award:focus-visible .jz-award-pop, .jz-award.jz-show .jz-award-pop { opacity: 1; visibility: visible; transform: translateX(-50%); }

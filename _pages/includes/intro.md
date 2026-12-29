@@ -31,6 +31,24 @@ I bring these methods to <b>biomedicine</b>: modelling virtual anatomy in medica
 </div>
 
 <script>
+  // Award icons: hover/focus shows details; tap toggles; keep the popup inside the viewport.
+  (function () {
+    function place(a) {
+      var p = a.querySelector('.jz-award-pop'); if (!p) return;
+      p.style.marginLeft = '0px';
+      var r = p.getBoundingClientRect(), pad = 8, dx = 0;
+      if (r.left < pad) dx = pad - r.left;
+      else if (r.right > window.innerWidth - pad) dx = (window.innerWidth - pad) - r.right;
+      p.style.marginLeft = dx + 'px';
+    }
+    document.addEventListener('mouseover', function (e) { var a = e.target.closest && e.target.closest('.jz-award'); if (a) place(a); });
+    document.addEventListener('focusin', function (e) { var a = e.target.closest && e.target.closest('.jz-award'); if (a) place(a); });
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('.jz-award');
+      document.querySelectorAll('.jz-award.jz-show').forEach(function (x) { if (x !== a) x.classList.remove('jz-show'); });
+      if (a) { e.preventDefault(); e.stopPropagation(); a.classList.toggle('jz-show'); place(a); }
+    }, true);
+  })();
   // Touch devices have no hover: tap the panels to show or hide the topic details.
   (function () {
     document.querySelectorAll('.jz-vision-col').forEach(function (col) {
@@ -52,9 +70,9 @@ I bring these methods to <b>biomedicine</b>: modelling virtual anatomy in medica
 <details>
 <summary><b>Background</b></summary>
 <p>
-I obtained a DPhil degree at the <a href='https://www.kennedy.ox.ac.uk'>Kennedy institute</a>, University of Oxford, under the supervision of <a href='https://www.kennedy.ox.ac.uk/team/tonia-vincent'>Prof. Tonia Vincent</a>, <a href='https://scholar.google.co.uk/citations?user=jMFx-usAAAAJ'>Dr. Ngee Han Lim</a> and <a href='https://www.bdi.ox.ac.uk/Team/bartek-papiez'>Prof. Bartlomiej W. Papiez</a>, 
-a MRes degree at the <a href='https://www.imperial.ac.uk/hamlyn-centre'>Hamlyn Center for Robotic Surgery</a>, Imperial College London, under the supervision of <a href='https://imr.sjtu.edu.cn/en/ab_lead/210.html'>Prof. Guang-Zhong Yang</a>, 
-and a BEng degree at University of Liverpool, with my final year project supervised by <a href='https://www.liverpool.ac.uk/electrical-engineering-and-electronics/staff/lin-jiang/'>Dr. Lin Jiang</a> and my second year project supervised by <a href='https://gr.xjtu.edu.cn/web/shusenyang'>Prof. Shusen Yang</a>.
+I obtained a DPhil degree{% include award.html name="Kennedy Trust Prize Studentship" org="The Kennedy Trust for Rheumatology Research" year="2019" note="Fewer than 6 awarded per year" %} at the <a href='https://www.kennedy.ox.ac.uk'>Kennedy institute</a>, University of Oxford, under the supervision of <a href='https://www.kennedy.ox.ac.uk/team/tonia-vincent'>Prof. Tonia Vincent</a>, <a href='https://scholar.google.co.uk/citations?user=jMFx-usAAAAJ'>Dr. Ngee Han Lim</a> and <a href='https://www.bdi.ox.ac.uk/Team/bartek-papiez'>Prof. Bartlomiej W. Papiez</a>, 
+a MRes degree{% include award.html name="Helen Hamlyn Scholarship" org="The Helen Hamlyn Trust, Hamlyn Centre" year="2017" note="About 4 awarded per year" %} at the <a href='https://www.imperial.ac.uk/hamlyn-centre'>Hamlyn Center for Robotic Surgery</a>, Imperial College London, under the supervision of <a href='https://imr.sjtu.edu.cn/en/ab_lead/210.html'>Prof. Guang-Zhong Yang</a>, 
+and a BEng degree{% include award.html name="Tuition Scholarship" org="University of Liverpool" year="2015" note="Top 5% of the department" %} at University of Liverpool, with my final year project supervised by <a href='https://www.liverpool.ac.uk/electrical-engineering-and-electronics/staff/lin-jiang/'>Dr. Lin Jiang</a> and my second year project supervised by <a href='https://gr.xjtu.edu.cn/web/shusenyang'>Prof. Shusen Yang</a>.
 </p>
 </details>
 </div>

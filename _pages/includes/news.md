@@ -19,7 +19,7 @@
 			font-weight: normal;
 			align-items: center;
 			position: relative;
-			padding-left: 56px;
+			padding-left: 4em;  /* room for the date plus a small gap before ":" */
 			z-index: 0;
 		}
 		ul.events li:before {

@@ -821,18 +821,20 @@ $jz-gold: #9a7428;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 1.25em;
-    height: 1.25em;
+    width: 1.4em;
+    height: 1.4em;
     margin: 0 0.15em 0 0.25em;
-    vertical-align: -0.15em;
-    font-size: 0.85em;
+    vertical-align: middle;
+    position: relative;
+    top: -0.08em;
+    font-size: 0.9em;
     color: $jz-gold;
     background: #f6efdc;
     border: 1px solid #e3d3a6;
     border-radius: 50%;
     cursor: pointer;
     transition: background-color 0.15s, color 0.15s, border-color 0.15s;
-    > i { font-size: 0.78em; }
+    > i { font-size: 0.8em; line-height: 1; }
     &:hover, &:focus, &.jz-show { background: $jz-gold; border-color: $jz-gold; color: #fff; outline: none; }
 }
 .jz-award-pop {

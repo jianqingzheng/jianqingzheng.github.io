@@ -120,7 +120,7 @@ H. Lou<abbr title="equal contribution">†</abbr><abbr class="jz-corr" title="Co
 <a href="https://colab.research.google.com/github/jianqingzheng/def_diff_rec/blob/main/def_diff_rec.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" /></a>
 </div>
 
-**J. Q. Zheng**<abbr title="equal contribution">†</abbr>, Y. Mo<abbr title="equal contribution">†</abbr>, Y. Sun, J. Li, F. Wu, Z. Wang, T. Vincent, B. W. Papiez
+**J. Q. Zheng**<abbr title="equal contribution">†</abbr><abbr class="jz-corr" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, Y. Mo<abbr title="equal contribution">†</abbr>, Y. Sun, J. Li, F. Wu, Z. Wang, T. Vincent, B. W. Papiez
 {: .jz-authors}
 
 - This is the **first study** to explore diverse deformation generation for one specific image without an atlas image.
@@ -165,7 +165,7 @@ H. Lou<abbr title="equal contribution">†</abbr><abbr class="jz-corr" title="Co
 </div>
 </div>
 
-**J. Q. Zheng**, Z. Wang, B. Huang, N. H. Lim, B. W. Papiez
+**J. Q. Zheng**<abbr class="jz-corr" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, Z. Wang, B. Huang, N. H. Lim, B. W. Papiez
 {: .jz-authors}
 
 - This is the **first quantitative investigation** of deep learning methods for **discontinuous deformable registration**.
@@ -235,7 +235,7 @@ Y. Zhang, **J. Q. Zheng**, M. Chappell<abbr class="jz-corr" title="Corresponding
 [![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--3--030--61056--2__6-darkyellow)](https://doi.org/10.1007/978-3-030-61056-2_6)
 [![arXiv](https://img.shields.io/badge/arXiv-2101.10248-b31b1b.svg)](https://arxiv.org/abs/2101.10248)
 
-**J. Q. Zheng**, N. H. Lim, B. W. Papiez
+**J. Q. Zheng**<abbr class="jz-corr" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, N. H. Lim, B. W. Papiez
 {: .jz-authors}
 
 - It is the **earliest work** that applies the **attention mechanism** to **image registration**, enabling **sub-voxel errors** even from an arbitrary initial orientation.

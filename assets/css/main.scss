@@ -752,6 +752,17 @@ body { line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoo
         &.jz-more-left.jz-more-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); }
         strong { color: #2b3138; }
         abbr { color: #6b737a; }
+        // corresponding author: small envelope, raised like a superscript
+        abbr.jz-corr {
+            border-bottom: 0;
+            text-decoration: none;
+            margin-left: 2px;
+            font-size: 0.68em;
+            vertical-align: 0.45em;
+            color: #8a949b;
+            cursor: help;
+        }
+        strong + abbr.jz-corr, strong ~ abbr.jz-corr { color: #8a949b; }
     }
     // Key highlight: the one-sentence takeaway, with a navy accent bar
     ul.jz-highlight {
@@ -873,3 +884,6 @@ $jz-gold: #9a7428;
 .jz-award.jz-below .jz-award-pop { bottom: auto; top: calc(100% + 8px); border-top: 1px solid #e3e6e8; border-bottom: 3px solid $jz-gold; }
 @media (hover: hover) { .jz-award:hover .jz-award-pop { opacity: 1; visibility: visible; transform: translateX(-50%); } }
 .jz-award:focus-visible .jz-award-pop, .jz-award.jz-show .jz-award-pop { opacity: 1; visibility: visible; transform: translateX(-50%); }
+
+// visually hidden text (kept for copy/paste and screen readers)
+.jz-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

@@ -19,7 +19,7 @@
 <a href="https://arxiv.org/abs/2510.14058"><img src="https://img.shields.io/badge/Nature%20Communications-accepted-darkcyan" alt="Nature Communications"></a>
 </div>
 
-R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<abbr title="co-corresponding author">*</abbr>, Y. Z. Lu, J. W. Cui, Q. Ren, Y. J. Yu, J. E. Wu, Z. Y. Wang, X. L. Lin, D. Zhang, M. Tang, C. Masouros, H. Liu, C. P. Liu<abbr title="co-corresponding author">*</abbr>
+R. Yang<abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, J. Hu, **J. Q. Zheng**<abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, Y. Z. Lu, J. W. Cui, Q. Ren, Y. J. Yu, J. E. Wu, Z. Y. Wang, X. L. Lin, D. Zhang, M. Tang, C. Masouros, H. Liu, C. P. Liu<abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>
 {: .jz-authors}
 
 - AI inference is performed **within the optical communication link**, so computation and transmission no longer add up in latency, enabling **real-time AI perception for telesurgery**.
@@ -51,7 +51,7 @@ R. Yang<abbr title="co-corresponding author">*</abbr>, J. Hu, **J. Q. Zheng**<ab
 <a href="https://github.com/alice-svg/ClonoTrace"><img src="https://img.shields.io/github/stars/alice-svg/ClonoTrace?style=social&label=Code+★" alt="code"></a>
 </div>
 
-H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding author">*</abbr>, M. Zhang<abbr title="equal contribution">†</abbr>, B. Zhang, Q. Lu, **J. Q. Zheng**<abbr title="co-corresponding author">*</abbr>, X. Cao<abbr title="co-corresponding author">*</abbr>
+H. Lou<abbr title="equal contribution">†</abbr><abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, M. Zhang<abbr title="equal contribution">†</abbr>, B. Zhang, Q. Lu, **J. Q. Zheng**<abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, X. Cao<abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>
 {: .jz-authors}
 
 - A **receptor-informed trajectory inference** framework that fuses **BCR sequence maturation** with single-cell transcriptomics to trace how B cells develop in health and disease.
@@ -84,7 +84,7 @@ H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding a
 <a href="https://github.com/jianqingzheng/CaliPPer"><img src="https://img.shields.io/github/stars/jianqingzheng/CaliPPer?style=social&label=Code+★" alt="code"></a>
 </div>
 
-**J. Q. Zheng**<abbr title="equal contribution">†</abbr><abbr title="co-corresponding author">*</abbr>, H. Lou<abbr title="equal contribution">†</abbr>, Z. Yin<abbr title="equal contribution">†</abbr>, S. Farrar, Y. Zhou, E. Antoun, X. Cao<abbr title="co-corresponding author">*</abbr>, T. Dong<abbr title="co-corresponding author">*</abbr>
+**J. Q. Zheng**<abbr title="equal contribution">†</abbr><abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, H. Lou<abbr title="equal contribution">†</abbr>, Z. Yin<abbr title="equal contribution">†</abbr>, S. Farrar, Y. Zhou, E. Antoun, X. Cao<abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>, T. Dong<abbr class="jz-corr" title="Co-corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>
 {: .jz-authors}
 
 - A post-hoc framework that predicts **how well a binding-prediction model will perform on a new dataset**, and recalibrates its predictions **without new labels**.
@@ -198,7 +198,7 @@ H. Lou<abbr title="equal contribution">†</abbr><abbr title="co-corresponding a
 <a href="https://doi.org/10.1109/TSP.2024.3374115"><img src="https://img.shields.io/badge/DOI-10.1109%2FTSP.2024.3374115-darkyellow" alt="DOI"></a>
 </div>
 
-Y. Zhang, **J. Q. Zheng**, M. Chappell<abbr title="corresponding author">*</abbr>
+Y. Zhang, **J. Q. Zheng**, M. Chappell<abbr class="jz-corr" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i><span class="jz-sr">*</span></abbr>
 {: .jz-authors}
 
 - A VAE-like network that performs **Bayesian parameter and uncertainty estimation** for **any non-linear forward model**, amortising inference across voxels and datasets.

@@ -69,6 +69,7 @@ the 28th-43th <a href="http://www.olsa.life/">Oxford Life Science Association</a
 </summary>
 <ul>
 <li> Medical Image Analysis (MedIA), Elsevier</li>
+<li> Information Fusion, Elsevier</li>
 <li> Pattern Recognition (PR), Elsevier</li>
 <li> Artificial Intelligence in Medicine (AIIM), Elsevier</li>
 <li> Computer Methods and Programs in Biomedicine (CMPB), Elsevier</li>
